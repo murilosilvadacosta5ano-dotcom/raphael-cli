@@ -399,6 +399,7 @@ dependencies = [
  "anyhow",
  "base64 0.22.1",
  "chrono",
+ "core_test_support",
  "raphael-app-server-protocol",
  "raphael-config",
  "raphael-core",
@@ -408,7 +409,6 @@ dependencies = [
  "raphael-models-manager",
  "raphael-protocol",
  "raphael-utils-cargo-bin",
- "core_test_support",
  "serde",
  "serde_json",
  "shlex",
@@ -1863,2620 +1863,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "raphael-agent-graph-store"
-version = "0.0.0"
-dependencies = [
- "raphael-protocol",
- "raphael-state",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
-]
-
-[[package]]
-name = "raphael-agent-identity"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "base64 0.22.1",
- "chrono",
- "raphael-protocol",
- "crypto_box",
- "ed25519-dalek",
- "jsonwebtoken",
- "pretty_assertions",
- "rand 0.9.3",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
- "sha2 0.10.9",
-]
-
-[[package]]
-name = "raphael-analytics"
-version = "0.0.0"
-dependencies = [
- "raphael-app-server-protocol",
- "raphael-git-utils",
- "raphael-login",
- "raphael-model-provider",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-state",
- "raphael-utils-absolute-path",
- "os_info",
- "pretty_assertions",
- "serde",
- "serde_json",
- "sha1 0.10.6",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-ansi-escape"
-version = "0.0.0"
-dependencies = [
- "ansi-to-tui",
- "ratatui",
- "tracing",
-]
-
-[[package]]
-name = "raphael-api"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "assert_matches",
- "async-channel",
- "base64 0.22.1",
- "bytes",
- "chrono",
- "raphael-client",
- "raphael-protocol",
- "raphael-utils-rustls-provider",
- "eventsource-stream",
- "futures",
- "http 1.4.0",
- "pretty_assertions",
- "regex-lite",
- "reqwest 0.12.28",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "thiserror 2.0.18",
- "tokio",
- "tokio-test",
- "tokio-tungstenite",
- "tokio-util",
- "tracing",
- "tungstenite",
- "url",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-app-server"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "app_test_support",
- "axum",
- "base64 0.22.1",
- "chrono",
- "clap",
- "raphael-analytics",
- "raphael-app-server-protocol",
- "raphael-app-server-transport",
- "raphael-arg0",
- "raphael-backend-client",
- "raphael-chatgpt",
- "raphael-cloud-config",
- "raphael-config",
- "raphael-connectors",
- "raphael-core",
- "raphael-core-plugins",
- "raphael-exec-server",
- "raphael-extension-api",
- "raphael-external-agent-migration",
- "raphael-external-agent-sessions",
- "raphael-features",
- "raphael-feedback",
- "raphael-file-search",
- "raphael-file-watcher",
- "raphael-git-utils",
- "raphael-goal-extension",
- "raphael-guardian",
- "raphael-home",
- "raphael-hooks",
- "raphael-image-generation-extension",
- "raphael-login",
- "raphael-mcp",
- "raphael-mcp-extension",
- "raphael-memories-extension",
- "raphael-memories-write",
- "raphael-model-provider",
- "raphael-model-provider-info",
- "raphael-models-manager",
- "raphael-otel",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-rmcp-client",
- "raphael-rollout",
- "raphael-sandboxing",
- "raphael-shell-command",
- "raphael-skills-extension",
- "raphael-state",
- "raphael-thread-store",
- "raphael-tools",
- "raphael-utils-absolute-path",
- "raphael-utils-cargo-bin",
- "raphael-utils-cli",
- "raphael-utils-json-to-toml",
- "raphael-utils-path-uri",
- "raphael-utils-pty",
- "raphael-web-search-extension",
- "raphael-windows-sandbox",
- "core_test_support",
- "flate2",
- "futures",
- "hmac 0.12.1",
- "opentelemetry",
- "opentelemetry_sdk",
- "pretty_assertions",
- "reqwest 0.12.28",
- "rmcp",
- "serde",
- "serde_json",
- "serial_test",
- "sha2 0.10.9",
- "shlex",
- "tar",
- "tempfile",
- "thiserror 2.0.18",
- "time",
- "tokio",
- "tokio-tungstenite",
- "tokio-util",
- "toml 0.9.11+spec-1.1.0",
- "toml_edit 0.24.0+spec-1.1.0",
- "tracing",
- "tracing-opentelemetry",
- "tracing-subscriber",
- "url",
- "uuid",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-app-server-client"
-version = "0.0.0"
-dependencies = [
- "raphael-app-server",
- "raphael-app-server-protocol",
- "raphael-arg0",
- "raphael-config",
- "raphael-core",
- "raphael-exec-server",
- "raphael-feedback",
- "raphael-protocol",
- "raphael-uds",
- "raphael-utils-absolute-path",
- "raphael-utils-rustls-provider",
- "futures",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
- "tokio-tungstenite",
- "toml 0.9.11+spec-1.1.0",
- "tracing",
- "url",
-]
-
-[[package]]
-name = "raphael-app-server-daemon"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-app-server-protocol",
- "raphael-app-server-transport",
- "raphael-uds",
- "raphael-utils-home-dir",
- "futures",
- "libc",
- "pretty_assertions",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "tokio",
- "tokio-tungstenite",
-]
-
-[[package]]
-name = "raphael-app-server-protocol"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "raphael-experimental-api-macros",
- "raphael-protocol",
- "raphael-shell-command",
- "raphael-utils-absolute-path",
- "raphael-utils-cargo-bin",
- "raphael-utils-path-uri",
- "inventory",
- "pretty_assertions",
- "rmcp",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "serde_with",
- "similar",
- "strum_macros 0.28.0",
- "tempfile",
- "thiserror 2.0.18",
- "tracing",
- "ts-rs",
- "uuid",
-]
-
-[[package]]
-name = "raphael-app-server-test-client"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "raphael-app-server-protocol",
- "raphael-core",
- "raphael-otel",
- "raphael-protocol",
- "raphael-utils-cli",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tokio",
- "tracing",
- "tracing-subscriber",
- "tungstenite",
- "url",
- "uuid",
-]
-
-[[package]]
-name = "raphael-app-server-transport"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "axum",
- "base64 0.22.1",
- "chrono",
- "clap",
- "raphael-api",
- "raphael-app-server-protocol",
- "raphael-config",
- "raphael-core",
- "raphael-login",
- "raphael-model-provider",
- "raphael-protocol",
- "raphael-state",
- "raphael-uds",
- "raphael-utils-absolute-path",
- "raphael-utils-rustls-provider",
- "constant_time_eq 0.3.1",
- "futures",
- "gethostname",
- "hmac 0.12.1",
- "httpdate",
- "jsonwebtoken",
- "owo-colors",
- "pretty_assertions",
- "rand 0.9.3",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "time",
- "tokio",
- "tokio-tungstenite",
- "tokio-util",
- "tracing",
- "url",
- "uuid",
-]
-
-[[package]]
-name = "raphael-apply-patch"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "assert_cmd",
- "assert_matches",
- "raphael-exec-server",
- "raphael-utils-absolute-path",
- "raphael-utils-cargo-bin",
- "raphael-utils-path-uri",
- "pretty_assertions",
- "similar",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tree-sitter",
- "tree-sitter-bash",
-]
-
-[[package]]
-name = "raphael-arg0"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-apply-patch",
- "raphael-exec-server",
- "raphael-install-context",
- "raphael-linux-sandbox",
- "raphael-sandboxing",
- "raphael-shell-escalation",
- "raphael-utils-absolute-path",
- "raphael-utils-home-dir",
- "raphael-windows-sandbox",
- "dotenvy",
- "pretty_assertions",
- "tempfile",
- "tokio",
-]
-
-[[package]]
-name = "raphael-async-utils"
-version = "0.0.0"
-dependencies = [
- "pretty_assertions",
- "tokio",
- "tokio-util",
-]
-
-[[package]]
-name = "raphael-aws-auth"
-version = "0.0.0"
-dependencies = [
- "aws-config",
- "aws-credential-types",
- "aws-sigv4",
- "aws-types",
- "bytes",
- "http 1.4.0",
- "pretty_assertions",
- "thiserror 2.0.18",
- "tokio",
-]
-
-[[package]]
-name = "raphael-backend-client"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-api",
- "raphael-backend-openapi-models",
- "raphael-client",
- "raphael-login",
- "raphael-model-provider",
- "raphael-protocol",
- "pretty_assertions",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "raphael-backend-openapi-models"
-version = "0.0.0"
-dependencies = [
- "serde",
- "serde_json",
- "serde_with",
-]
-
-[[package]]
-name = "raphael-bwrap"
-version = "0.0.0"
-dependencies = [
- "cc",
- "libc",
- "pkg-config",
-]
-
-[[package]]
-name = "raphael-chatgpt"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "raphael-connectors",
- "raphael-core",
- "raphael-git-utils",
- "raphael-login",
- "raphael-model-provider",
- "raphael-plugin",
- "raphael-utils-cargo-bin",
- "raphael-utils-cli",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
-]
-
-[[package]]
-name = "raphael-cli"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "app_test_support",
- "assert_cmd",
- "assert_matches",
- "clap",
- "clap_complete",
- "raphael-api",
- "raphael-app-server",
- "raphael-app-server-daemon",
- "raphael-app-server-protocol",
- "raphael-app-server-test-client",
- "raphael-arg0",
- "raphael-chatgpt",
- "raphael-cloud-tasks",
- "raphael-config",
- "raphael-core",
- "raphael-core-plugins",
- "raphael-exec",
- "raphael-exec-server",
- "raphael-execpolicy",
- "raphael-features",
- "raphael-git-utils",
- "raphael-home",
- "raphael-install-context",
- "raphael-login",
- "raphael-mcp",
- "raphael-mcp-server",
- "raphael-memories-write",
- "raphael-model-provider",
- "raphael-models-manager",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-responses-api-proxy",
- "raphael-rmcp-client",
- "raphael-rollout",
- "raphael-rollout-trace",
- "raphael-sandboxing",
- "raphael-state",
- "raphael-stdio-to-uds",
- "raphael-terminal-detection",
- "raphael-tui",
- "raphael-utils-absolute-path",
- "raphael-utils-cargo-bin",
- "raphael-utils-cli",
- "raphael-utils-path",
- "raphael-windows-sandbox",
- "crossterm",
- "http 1.4.0",
- "insta",
- "libc",
- "os_info",
- "owo-colors",
- "predicates",
- "pretty_assertions",
- "regex-lite",
- "serde",
- "serde_json",
- "sqlx",
- "supports-color 3.0.2",
- "sys-locale",
- "tempfile",
- "tokio",
- "toml 0.9.11+spec-1.1.0",
- "tracing",
- "tracing-appender",
- "tracing-subscriber",
- "unicode-segmentation",
- "url",
- "which 8.0.0",
- "windows-sys 0.52.0",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-client"
-version = "0.0.0"
-dependencies = [
- "bytes",
- "raphael-utils-cargo-bin",
- "raphael-utils-rustls-provider",
- "eventsource-stream",
- "futures",
- "http 1.4.0",
- "opentelemetry",
- "opentelemetry_sdk",
- "pretty_assertions",
- "rand 0.9.3",
- "rcgen",
- "reqwest 0.12.28",
- "rustls",
- "rustls-native-certs",
- "rustls-pki-types",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "system-configuration",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tracing",
- "tracing-opentelemetry",
- "tracing-subscriber",
- "windows-sys 0.52.0",
- "zstd 0.13.3",
-]
-
-[[package]]
-name = "raphael-cloud-config"
-version = "0.0.0"
-dependencies = [
- "base64 0.22.1",
- "chrono",
- "raphael-agent-identity",
- "raphael-backend-client",
- "raphael-config",
- "raphael-core",
- "raphael-login",
- "raphael-otel",
- "raphael-protocol",
- "hmac 0.12.1",
- "pretty_assertions",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-cloud-tasks"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "clap",
- "raphael-client",
- "raphael-cloud-tasks-client",
- "raphael-cloud-tasks-mock-client",
- "raphael-core",
- "raphael-git-utils",
- "raphael-login",
- "raphael-model-provider",
- "raphael-tui",
- "raphael-utils-cli",
- "crossterm",
- "owo-colors",
- "pretty_assertions",
- "ratatui",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
- "supports-color 3.0.2",
- "tokio",
- "tokio-stream",
- "tracing",
- "tracing-subscriber",
- "unicode-width 0.2.1",
-]
-
-[[package]]
-name = "raphael-cloud-tasks-client"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "raphael-api",
- "raphael-backend-client",
- "raphael-git-utils",
- "serde",
- "serde_json",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "raphael-cloud-tasks-mock-client"
-version = "0.0.0"
-dependencies = [
- "chrono",
- "raphael-cloud-tasks-client",
- "diffy",
-]
-
-[[package]]
-name = "raphael-code-mode"
-version = "0.0.0"
-dependencies = [
- "raphael-code-mode-protocol",
- "raphael-protocol",
- "deno_core_icudata",
- "futures",
- "pretty_assertions",
- "serde_json",
- "tokio",
- "tokio-util",
- "tracing",
- "v8",
-]
-
-[[package]]
-name = "raphael-code-mode-host"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-code-mode",
- "raphael-code-mode-protocol",
- "raphael-protocol",
- "raphael-utils-cargo-bin",
- "pretty_assertions",
- "serde_json",
- "tokio",
- "tokio-util",
-]
-
-[[package]]
-name = "raphael-code-mode-protocol"
-version = "0.0.0"
-dependencies = [
- "raphael-protocol",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tokio",
- "tokio-util",
-]
-
-[[package]]
-name = "raphael-collaboration-mode-templates"
-version = "0.0.0"
-
-[[package]]
-name = "raphael-config"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "base64 0.22.1",
- "raphael-execpolicy",
- "raphael-features",
- "raphael-file-system",
- "raphael-git-utils",
- "raphael-model-provider-info",
- "raphael-network-proxy",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-path",
- "raphael-utils-path-uri",
- "core-foundation 0.9.4",
- "dns-lookup",
- "dunce",
- "futures",
- "gethostname",
- "indexmap 2.14.0",
- "libc",
- "multimap",
- "pretty_assertions",
- "prost 0.14.3",
- "regex-lite",
- "schemars 0.8.22",
- "serde",
- "serde_ignored",
- "serde_json",
- "serde_path_to_error",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tokio-stream",
- "toml 0.9.11+spec-1.1.0",
- "toml_edit 0.24.0+spec-1.1.0",
- "tonic",
- "tonic-prost",
- "tonic-prost-build",
- "tracing",
- "wildmatch",
- "winapi-util",
- "windows-sys 0.52.0",
-]
-
-[[package]]
-name = "raphael-connectors"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-config",
- "raphael-plugin",
- "indexmap 2.14.0",
- "pretty_assertions",
- "serde",
- "serde_json",
- "sha1 0.10.6",
- "tempfile",
- "tokio",
- "tracing",
- "urlencoding",
-]
-
-[[package]]
-name = "raphael-connectors-extension"
-version = "0.0.0"
-dependencies = [
- "raphael-connectors",
- "raphael-core-plugins",
- "raphael-plugin",
- "raphael-utils-path-uri",
- "serde_json",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "raphael-context-fragments"
-version = "0.0.0"
-dependencies = [
- "raphael-protocol",
- "raphael-utils-string",
-]
-
-[[package]]
-name = "raphael-core"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "arc-swap",
- "assert_cmd",
- "assert_matches",
- "async-channel",
- "base64 0.22.1",
- "bm25",
- "chrono",
- "clap",
- "raphael-agent-graph-store",
- "raphael-analytics",
- "raphael-api",
- "raphael-app-server-protocol",
- "raphael-apply-patch",
- "raphael-async-utils",
- "raphael-code-mode",
- "raphael-config",
- "raphael-connectors",
- "raphael-context-fragments",
- "raphael-core-plugins",
- "raphael-core-skills",
- "raphael-exec-server",
- "raphael-execpolicy",
- "raphael-extension-api",
- "raphael-features",
- "raphael-feedback",
- "raphael-file-system",
- "raphael-git-utils",
- "raphael-home",
- "raphael-hooks",
- "raphael-image-generation-extension",
- "raphael-install-context",
- "raphael-login",
- "raphael-mcp",
- "raphael-memories-read",
- "raphael-model-provider",
- "raphael-model-provider-info",
- "raphael-models-manager",
- "raphael-network-proxy",
- "raphael-otel",
- "raphael-plugin",
- "raphael-prompts",
- "raphael-protocol",
- "raphael-response-debug-context",
- "raphael-rmcp-client",
- "raphael-rollout",
- "raphael-rollout-trace",
- "raphael-sandboxing",
- "raphael-shell-command",
- "raphael-shell-escalation",
- "raphael-state",
- "raphael-terminal-detection",
- "raphael-test-binary-support",
- "raphael-thread-store",
- "raphael-tools",
- "raphael-utils-absolute-path",
- "raphael-utils-cache",
- "raphael-utils-cargo-bin",
- "raphael-utils-home-dir",
- "raphael-utils-image",
- "raphael-utils-output-truncation",
- "raphael-utils-path",
- "raphael-utils-path-uri",
- "raphael-utils-plugins",
- "raphael-utils-pty",
- "raphael-utils-stream-parser",
- "raphael-utils-string",
- "raphael-web-search-extension",
- "raphael-windows-sandbox",
- "core_test_support",
- "csv",
- "ctor 0.6.3",
- "dirs",
- "dunce",
- "eventsource-stream",
- "futures",
- "http 1.4.0",
- "iana-time-zone",
- "image",
- "indexmap 2.14.0",
- "insta",
- "libc",
- "maplit",
- "once_cell",
- "openssl-sys",
- "opentelemetry",
- "opentelemetry_sdk",
- "predicates",
- "pretty_assertions",
- "rand 0.9.3",
- "regex-lite",
- "reqwest 0.12.28",
- "rmcp",
- "serde",
- "serde_json",
- "serial_test",
- "sha1 0.10.6",
- "shlex",
- "similar",
- "tempfile",
- "test-case",
- "test-log",
- "thiserror 2.0.18",
- "tokio",
- "tokio-tungstenite",
- "tokio-util",
- "toml 0.9.11+spec-1.1.0",
- "toml_edit 0.24.0+spec-1.1.0",
- "tracing",
- "tracing-opentelemetry",
- "tracing-subscriber",
- "tracing-test",
- "url",
- "uuid",
- "walkdir",
- "which 8.0.0",
- "whoami 1.6.1",
- "wiremock",
- "zstd 0.13.3",
-]
-
-[[package]]
-name = "raphael-core-api"
-version = "0.0.0"
-dependencies = [
- "raphael-analytics",
- "raphael-app-server-protocol",
- "raphael-arg0",
- "raphael-config",
- "raphael-core",
- "raphael-exec-server",
- "raphael-extension-api",
- "raphael-features",
- "raphael-home",
- "raphael-login",
- "raphael-model-provider-info",
- "raphael-models-manager",
- "raphael-protocol",
- "raphael-utils-absolute-path",
-]
-
-[[package]]
-name = "raphael-core-plugins"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "raphael-analytics",
- "raphael-app-server-protocol",
- "raphael-config",
- "raphael-connectors",
- "raphael-core-skills",
- "raphael-exec-server",
- "raphael-git-utils",
- "raphael-hooks",
- "raphael-login",
- "raphael-mcp",
- "raphael-model-provider",
- "raphael-otel",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-tools",
- "raphael-utils-absolute-path",
- "raphael-utils-path",
- "raphael-utils-path-uri",
- "raphael-utils-plugins",
- "dirs",
- "flate2",
- "libc",
- "pretty_assertions",
- "regex",
- "reqwest 0.12.28",
- "semver",
- "serde",
- "serde_json",
- "tar",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "toml 0.9.11+spec-1.1.0",
- "tracing",
- "tracing-subscriber",
- "tracing-test",
- "url",
- "wiremock",
- "zip 2.4.2",
-]
-
-[[package]]
-name = "raphael-core-skills"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-analytics",
- "raphael-config",
- "raphael-context-fragments",
- "raphael-exec-server",
- "raphael-login",
- "raphael-model-provider",
- "raphael-otel",
- "raphael-protocol",
- "raphael-shell-command",
- "raphael-skills",
- "raphael-utils-absolute-path",
- "raphael-utils-output-truncation",
- "raphael-utils-path-uri",
- "raphael-utils-plugins",
- "dirs",
- "dunce",
- "futures",
- "pretty_assertions",
- "serde",
- "serde_json",
- "serde_yaml",
- "shlex",
- "tempfile",
- "tokio",
- "toml 0.9.11+spec-1.1.0",
- "tracing",
- "zip 2.4.2",
-]
-
-[[package]]
-name = "raphael-exec"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "assert_cmd",
- "clap",
- "raphael-app-server-client",
- "raphael-app-server-protocol",
- "raphael-apply-patch",
- "raphael-arg0",
- "raphael-cloud-config",
- "raphael-config",
- "raphael-core",
- "raphael-feedback",
- "raphael-git-utils",
- "raphael-login",
- "raphael-model-provider-info",
- "raphael-otel",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-cargo-bin",
- "raphael-utils-cli",
- "raphael-utils-oss",
- "raphael-utils-sandbox-summary",
- "core_test_support",
- "libc",
- "opentelemetry",
- "opentelemetry_sdk",
- "owo-colors",
- "predicates",
- "pretty_assertions",
- "serde",
- "serde_json",
- "supports-color 3.0.2",
- "tempfile",
- "tokio",
- "tracing",
- "tracing-opentelemetry",
- "tracing-subscriber",
- "ts-rs",
- "uuid",
- "walkdir",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-exec-server"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "arc-swap",
- "axum",
- "base64 0.22.1",
- "bytes",
- "clatter",
- "raphael-api",
- "raphael-client",
- "raphael-exec-server-protocol",
- "raphael-file-system",
- "raphael-network-proxy",
- "raphael-otel",
- "raphael-protocol",
- "raphael-sandboxing",
- "raphael-test-binary-support",
- "raphael-utils-absolute-path",
- "raphael-utils-path-uri",
- "raphael-utils-pty",
- "raphael-utils-rustls-provider",
- "ctor 0.6.3",
- "futures",
- "http 1.4.0",
- "libc",
- "opentelemetry",
- "opentelemetry_sdk",
- "pretty_assertions",
- "prost 0.14.3",
- "rcgen",
- "reqwest 0.12.28",
- "rustls",
- "serde",
- "serde_json",
- "serial_test",
- "tempfile",
- "test-case",
- "thiserror 2.0.18",
- "tokio",
- "tokio-tungstenite",
- "tokio-util",
- "toml 0.9.11+spec-1.1.0",
- "tracing",
- "tracing-opentelemetry",
- "tracing-subscriber",
- "uuid",
- "windows-sys 0.52.0",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-exec-server-protocol"
-version = "0.0.0"
-dependencies = [
- "base64 0.22.1",
- "raphael-file-system",
- "raphael-network-proxy",
- "raphael-protocol",
- "raphael-shell-command",
- "raphael-utils-path-uri",
- "pretty_assertions",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "raphael-execpolicy"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "raphael-utils-absolute-path",
- "multimap",
- "pretty_assertions",
- "serde",
- "serde_json",
- "shlex",
- "starlark",
- "tempfile",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "raphael-execpolicy-legacy"
-version = "0.0.0"
-dependencies = [
- "allocative",
- "anyhow",
- "clap",
- "derive_more 2.1.1",
- "env_logger",
- "log",
- "multimap",
- "path-absolutize",
- "regex-lite",
- "serde",
- "serde_json",
- "serde_with",
- "starlark",
- "tempfile",
-]
-
-[[package]]
-name = "raphael-experimental-api-macros"
-version = "0.0.0"
-dependencies = [
- "proc-macro2",
- "quote",
- "syn 2.0.117",
-]
-
-[[package]]
-name = "raphael-extension-api"
-version = "0.0.0"
-dependencies = [
- "raphael-config",
- "raphael-context-fragments",
- "raphael-protocol",
- "raphael-tools",
- "raphael-utils-absolute-path",
- "pretty_assertions",
- "serde_json",
- "tokio",
-]
-
-[[package]]
-name = "raphael-external-agent-migration"
-version = "0.0.0"
-dependencies = [
- "raphael-hooks",
- "pretty_assertions",
- "serde_json",
- "serde_yaml",
- "tempfile",
- "toml 0.9.11+spec-1.1.0",
-]
-
-[[package]]
-name = "raphael-external-agent-sessions"
-version = "0.0.0"
-dependencies = [
- "chrono",
- "raphael-app-server-protocol",
- "raphael-protocol",
- "raphael-utils-output-truncation",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
-]
-
-[[package]]
-name = "raphael-features"
-version = "0.0.0"
-dependencies = [
- "raphael-otel",
- "raphael-protocol",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde",
- "toml 0.9.11+spec-1.1.0",
- "tracing",
-]
-
-[[package]]
-name = "raphael-feedback"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-login",
- "raphael-protocol",
- "pretty_assertions",
- "sentry",
- "tracing",
- "tracing-subscriber",
-]
-
-[[package]]
-name = "raphael-file-search"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "crossbeam-channel",
- "ignore",
- "nucleo",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
-]
-
-[[package]]
-name = "raphael-file-system"
-version = "0.0.0"
-dependencies = [
- "bytes",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-path-uri",
- "futures",
- "serde",
-]
-
-[[package]]
-name = "raphael-file-watcher"
-version = "0.0.0"
-dependencies = [
- "notify",
- "pretty_assertions",
- "tempfile",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-git-utils"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "raphael-file-system",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-path-uri",
- "futures",
- "gix",
- "once_cell",
- "pretty_assertions",
- "regex",
- "schemars 0.8.22",
- "serde",
- "similar",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "ts-rs",
- "walkdir",
-]
-
-[[package]]
-name = "raphael-goal-extension"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "raphael-analytics",
- "raphael-core",
- "raphael-extension-api",
- "raphael-otel",
- "raphael-protocol",
- "raphael-state",
- "raphael-tools",
- "raphael-utils-template",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-guardian"
-version = "0.0.0"
-dependencies = [
- "raphael-core",
- "raphael-extension-api",
- "raphael-protocol",
-]
-
-[[package]]
-name = "raphael-home"
-version = "0.0.0"
-dependencies = [
- "raphael-extension-api",
- "raphael-utils-absolute-path",
- "pretty_assertions",
- "tempfile",
- "tokio",
-]
-
-[[package]]
-name = "raphael-hooks"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "raphael-config",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-output-truncation",
- "futures",
- "pretty_assertions",
- "regex",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
- "tracing",
- "uuid",
-]
-
-[[package]]
-name = "raphael-image-generation-extension"
-version = "0.0.0"
-dependencies = [
- "base64 0.22.1",
- "raphael-api",
- "raphael-core",
- "raphael-exec-server",
- "raphael-extension-api",
- "raphael-login",
- "raphael-model-provider",
- "raphael-model-provider-info",
- "raphael-protocol",
- "raphael-tools",
- "raphael-utils-absolute-path",
- "raphael-utils-image",
- "raphael-utils-path-uri",
- "http 1.4.0",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-install-context"
-version = "0.0.0"
-dependencies = [
- "raphael-utils-absolute-path",
- "raphael-utils-home-dir",
- "pretty_assertions",
- "tempfile",
-]
-
-[[package]]
-name = "raphael-keyring-store"
-version = "0.0.0"
-dependencies = [
- "keyring",
- "tracing",
-]
-
-[[package]]
-name = "raphael-linux-sandbox"
-version = "0.0.0"
-dependencies = [
- "clap",
- "raphael-core",
- "raphael-install-context",
- "raphael-process-hardening",
- "raphael-protocol",
- "raphael-sandboxing",
- "raphael-utils-absolute-path",
- "globset",
- "landlock",
- "libc",
- "pretty_assertions",
- "seccompiler",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "tokio",
- "url",
-]
-
-[[package]]
-name = "raphael-lmstudio"
-version = "0.0.0"
-dependencies = [
- "raphael-core",
- "raphael-model-provider-info",
- "reqwest 0.12.28",
- "serde_json",
- "tokio",
- "tracing",
- "which 8.0.0",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-login"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "base64 0.22.1",
- "chrono",
- "raphael-agent-identity",
- "raphael-client",
- "raphael-config",
- "raphael-keyring-store",
- "raphael-model-provider-info",
- "raphael-otel",
- "raphael-protocol",
- "raphael-secrets",
- "raphael-terminal-detection",
- "raphael-utils-template",
- "core_test_support",
- "jsonwebtoken",
- "keyring",
- "once_cell",
- "os_info",
- "pretty_assertions",
- "rand 0.9.3",
- "regex-lite",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
- "serial_test",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.18",
- "tiny_http",
- "tokio",
- "tracing",
- "url",
- "urlencoding",
- "webbrowser",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-mcp"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "arc-swap",
- "async-channel",
- "raphael-api",
- "raphael-async-utils",
- "raphael-config",
- "raphael-connectors",
- "raphael-exec-server",
- "raphael-login",
- "raphael-model-provider",
- "raphael-otel",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-rmcp-client",
- "raphael-utils-path-uri",
- "raphael-utils-plugins",
- "futures",
- "pretty_assertions",
- "regex-lite",
- "rmcp",
- "serde",
- "serde_json",
- "sha1 0.10.6",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tokio-util",
- "tracing",
- "url",
-]
-
-[[package]]
-name = "raphael-mcp-extension"
-version = "0.0.0"
-dependencies = [
- "raphael-config",
- "raphael-connectors-extension",
- "raphael-core",
- "raphael-core-plugins",
- "raphael-exec-server",
- "raphael-extension-api",
- "raphael-features",
- "raphael-login",
- "raphael-mcp",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-path-uri",
- "pretty_assertions",
- "serde_json",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-mcp-server"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-arg0",
- "raphael-config",
- "raphael-core",
- "raphael-exec-server",
- "raphael-extension-api",
- "raphael-home",
- "raphael-login",
- "raphael-protocol",
- "raphael-shell-command",
- "raphael-utils-absolute-path",
- "raphael-utils-cli",
- "raphael-utils-json-to-toml",
- "core_test_support",
- "mcp_test_support",
- "os_info",
- "pretty_assertions",
- "rmcp",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "shlex",
- "tempfile",
- "tokio",
- "tracing",
- "tracing-subscriber",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-memories-extension"
-version = "0.0.0"
-dependencies = [
- "raphael-core",
- "raphael-extension-api",
- "raphael-features",
- "raphael-otel",
- "raphael-tools",
- "raphael-utils-absolute-path",
- "raphael-utils-output-truncation",
- "raphael-utils-template",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
-]
-
-[[package]]
-name = "raphael-memories-read"
-version = "0.0.0"
-dependencies = [
- "raphael-protocol",
- "raphael-shell-command",
- "raphael-utils-absolute-path",
- "pretty_assertions",
-]
-
-[[package]]
-name = "raphael-memories-write"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "raphael-backend-client",
- "raphael-config",
- "raphael-core",
- "raphael-features",
- "raphael-git-utils",
- "raphael-login",
- "raphael-model-provider",
- "raphael-model-provider-info",
- "raphael-models-manager",
- "raphael-otel",
- "raphael-protocol",
- "raphael-rollout",
- "raphael-rollout-trace",
- "raphael-secrets",
- "raphael-state",
- "raphael-terminal-detection",
- "raphael-utils-absolute-path",
- "raphael-utils-output-truncation",
- "raphael-utils-template",
- "core_test_support",
- "futures",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
- "tracing",
- "uuid",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-message-history"
-version = "0.0.0"
-dependencies = [
- "raphael-config",
- "memchr",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-model-provider"
-version = "0.0.0"
-dependencies = [
- "raphael-agent-identity",
- "raphael-api",
- "raphael-aws-auth",
- "raphael-client",
- "raphael-feedback",
- "raphael-login",
- "raphael-model-provider-info",
- "raphael-models-manager",
- "raphael-otel",
- "raphael-protocol",
- "raphael-response-debug-context",
- "http 1.4.0",
- "pretty_assertions",
- "serde_json",
- "tokio",
- "tracing",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-model-provider-info"
-version = "0.0.0"
-dependencies = [
- "raphael-api",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "http 1.4.0",
- "maplit",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde",
- "tempfile",
- "toml 0.9.11+spec-1.1.0",
-]
-
-[[package]]
-name = "raphael-models-manager"
-version = "0.0.0"
-dependencies = [
- "chrono",
- "raphael-collaboration-mode-templates",
- "raphael-login",
- "raphael-otel",
- "raphael-protocol",
- "raphael-utils-output-truncation",
- "raphael-utils-template",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "raphael-network-proxy"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "base64 0.22.1",
- "chrono",
- "clap",
- "raphael-utils-absolute-path",
- "raphael-utils-home-dir",
- "raphael-utils-rustls-provider",
- "globset",
- "pretty_assertions",
- "rama-core",
- "rama-http",
- "rama-http-backend",
- "rama-net",
- "rama-socks5",
- "rama-tcp",
- "rama-tls-rustls",
- "rama-unix",
- "rand 0.9.3",
- "rustls-native-certs",
- "schannel",
- "security-framework 3.5.1",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.18",
- "time",
- "tokio",
- "tracing",
- "url",
-]
-
-[[package]]
-name = "raphael-ollama"
-version = "0.0.0"
-dependencies = [
- "assert_matches",
- "async-stream",
- "bytes",
- "raphael-core",
- "raphael-model-provider-info",
- "futures",
- "memchr",
- "pretty_assertions",
- "reqwest 0.12.28",
- "semver",
- "serde_json",
- "tokio",
- "tracing",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-otel"
-version = "0.0.0"
-dependencies = [
- "chrono",
- "raphael-api",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-string",
- "eventsource-stream",
- "gethostname",
- "http 1.4.0",
- "opentelemetry",
- "opentelemetry-appender-tracing",
- "opentelemetry-otlp",
- "opentelemetry-semantic-conventions",
- "opentelemetry_sdk",
- "os_info",
- "pretty_assertions",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
- "strum_macros 0.28.0",
- "thiserror 2.0.18",
- "tokio",
- "tokio-tungstenite",
- "tracing",
- "tracing-opentelemetry",
- "tracing-subscriber",
-]
-
-[[package]]
-name = "raphael-plugin"
-version = "0.0.0"
-dependencies = [
- "raphael-config",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-path-uri",
- "raphael-utils-plugins",
- "pretty_assertions",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "raphael-process-hardening"
-version = "0.0.0"
-dependencies = [
- "libc",
- "pretty_assertions",
-]
-
-[[package]]
-name = "raphael-prompts"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-context-fragments",
- "raphael-execpolicy",
- "raphael-git-utils",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-template",
- "pretty_assertions",
-]
-
-[[package]]
-name = "raphael-protocol"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chardetng",
- "chrono",
- "raphael-async-utils",
- "raphael-execpolicy",
- "raphael-network-proxy",
- "raphael-utils-absolute-path",
- "raphael-utils-image",
- "raphael-utils-path-uri",
- "raphael-utils-string",
- "encoding_rs",
- "globset",
- "http 1.4.0",
- "icu_decimal",
- "icu_locale_core",
- "icu_provider",
- "landlock",
- "pretty_assertions",
- "quick-xml",
- "reqwest 0.12.28",
- "schemars 0.8.22",
- "seccompiler",
- "serde",
- "serde_json",
- "serde_with",
- "strum 0.27.2",
- "strum_macros 0.28.0",
- "sys-locale",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tracing",
- "ts-rs",
- "uuid",
- "wildmatch",
-]
-
-[[package]]
-name = "raphael-realtime-webrtc"
-version = "0.0.0"
-dependencies = [
- "libwebrtc",
- "thiserror 2.0.18",
- "tokio",
-]
-
-[[package]]
-name = "raphael-response-debug-context"
-version = "0.0.0"
-dependencies = [
- "base64 0.22.1",
- "raphael-api",
- "http 1.4.0",
- "pretty_assertions",
- "serde_json",
-]
-
-[[package]]
-name = "raphael-responses-api-proxy"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "raphael-process-hardening",
- "ctor 0.6.3",
- "libc",
- "pretty_assertions",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
- "tiny_http",
- "zeroize",
-]
-
-[[package]]
-name = "raphael-rmcp-client"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "axum",
- "base64 0.22.1",
- "bytes",
- "raphael-api",
- "raphael-config",
- "raphael-exec-server",
- "raphael-keyring-store",
- "raphael-protocol",
- "raphael-secrets",
- "raphael-utils-cargo-bin",
- "raphael-utils-home-dir",
- "raphael-utils-path-uri",
- "raphael-utils-pty",
- "futures",
- "keyring",
- "memchr",
- "oauth2",
- "pretty_assertions",
- "reqwest 0.13.4",
- "rmcp",
- "serde",
- "serde_json",
- "serial_test",
- "sha2 0.10.9",
- "sse-stream",
- "tempfile",
- "thiserror 2.0.18",
- "tiny_http",
- "tokio",
- "tracing",
- "urlencoding",
- "webbrowser",
- "which 8.0.0",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-rollout"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "raphael-file-search",
- "raphael-git-utils",
- "raphael-otel",
- "raphael-protocol",
- "raphael-state",
- "raphael-utils-path",
- "pretty_assertions",
- "regex",
- "serde",
- "serde_json",
- "tempfile",
- "time",
- "tokio",
- "tracing",
- "uuid",
- "zstd 0.13.3",
-]
-
-[[package]]
-name = "raphael-rollout-trace"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-code-mode",
- "raphael-protocol",
- "http 1.4.0",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "tracing",
- "uuid",
-]
-
-[[package]]
-name = "raphael-sandboxing"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-network-proxy",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-home-dir",
- "raphael-utils-path-uri",
- "raphael-windows-sandbox",
- "dunce",
- "libc",
- "pretty_assertions",
- "regex-lite",
- "serde_json",
- "tempfile",
- "tokio",
- "tracing",
- "url",
- "which 8.0.0",
-]
-
-[[package]]
-name = "raphael-secrets"
-version = "0.0.0"
-dependencies = [
- "age",
- "anyhow",
- "base64 0.22.1",
- "raphael-git-utils",
- "raphael-keyring-store",
- "keyring",
- "pretty_assertions",
- "rand 0.9.3",
- "regex",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "tracing",
-]
-
-[[package]]
-name = "raphael-shell-command"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "base64 0.22.1",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "libc",
- "once_cell",
- "pretty_assertions",
- "regex",
- "serde",
- "serde_json",
- "shlex",
- "tree-sitter",
- "tree-sitter-bash",
- "url",
- "which 8.0.0",
-]
-
-[[package]]
-name = "raphael-shell-escalation"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "libc",
- "pretty_assertions",
- "serde",
- "serde_json",
- "socket2 0.6.3",
- "tempfile",
- "tokio",
- "tokio-util",
- "tracing",
- "tracing-subscriber",
-]
-
-[[package]]
-name = "raphael-skills"
-version = "0.0.0"
-dependencies = [
- "raphael-utils-absolute-path",
- "include_dir",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "raphael-skills-extension"
-version = "0.0.0"
-dependencies = [
- "raphael-core-skills",
- "raphael-exec-server",
- "raphael-extension-api",
- "raphael-mcp",
- "raphael-protocol",
- "raphael-tools",
- "raphael-utils-absolute-path",
- "raphael-utils-path-uri",
- "raphael-utils-string",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "tokio",
- "tracing",
- "url",
-]
-
-[[package]]
-name = "raphael-state"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "chrono",
- "clap",
- "raphael-git-utils",
- "raphael-protocol",
- "dirs",
- "libsqlite3-sys",
- "log",
- "owo-colors",
- "pretty_assertions",
- "serde",
- "serde_json",
- "sqlx",
- "strum 0.27.2",
- "tokio",
- "tracing",
- "tracing-subscriber",
- "uuid",
-]
-
-[[package]]
-name = "raphael-stdio-to-uds"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "raphael-uds",
- "raphael-utils-cargo-bin",
- "pretty_assertions",
- "tempfile",
- "tokio",
-]
-
-[[package]]
-name = "raphael-terminal-detection"
-version = "0.0.0"
-dependencies = [
- "pretty_assertions",
- "tracing",
-]
-
-[[package]]
-name = "raphael-test-binary-support"
-version = "0.0.0"
-dependencies = [
- "raphael-arg0",
- "tempfile",
-]
-
-[[package]]
-name = "raphael-thread-manager-sample"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "clap",
- "raphael-core-api",
- "serde_json",
- "tracing",
-]
-
-[[package]]
-name = "raphael-thread-store"
-version = "0.0.0"
-dependencies = [
- "chrono",
- "raphael-git-utils",
- "raphael-install-context",
- "raphael-otel",
- "raphael-protocol",
- "raphael-rollout",
- "raphael-state",
- "raphael-utils-path",
- "pretty_assertions",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.18",
- "tokio",
- "tracing",
- "uuid",
-]
-
-[[package]]
-name = "raphael-tools"
-version = "0.0.0"
-dependencies = [
- "raphael-code-mode",
- "raphael-connectors",
- "raphael-features",
- "raphael-file-system",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-cargo-bin",
- "raphael-utils-output-truncation",
- "raphael-utils-pty",
- "raphael-utils-string",
- "jsonptr",
- "pretty_assertions",
- "rmcp",
- "serde",
- "serde_json",
- "thiserror 2.0.18",
- "tracing",
- "urlencoding",
-]
-
-[[package]]
-name = "raphael-tui"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "app_test_support",
- "arboard",
- "assert_matches",
- "base64 0.22.1",
- "chrono",
- "clap",
- "raphael-ansi-escape",
- "raphael-app-server-client",
- "raphael-app-server-protocol",
- "raphael-arg0",
- "raphael-cli",
- "raphael-cloud-config",
- "raphael-config",
- "raphael-connectors",
- "raphael-core-plugins",
- "raphael-core-skills",
- "raphael-exec-server",
- "raphael-features",
- "raphael-feedback",
- "raphael-file-search",
- "raphael-git-utils",
- "raphael-install-context",
- "raphael-login",
- "raphael-mcp",
- "raphael-message-history",
- "raphael-model-provider",
- "raphael-model-provider-info",
- "raphael-models-manager",
- "raphael-otel",
- "raphael-plugin",
- "raphael-protocol",
- "raphael-rollout",
- "raphael-sandboxing",
- "raphael-shell-command",
- "raphael-state",
- "raphael-terminal-detection",
- "raphael-utils-absolute-path",
- "raphael-utils-approval-presets",
- "raphael-utils-cargo-bin",
- "raphael-utils-cli",
- "raphael-utils-elapsed",
- "raphael-utils-fuzzy-match",
- "raphael-utils-home-dir",
- "raphael-utils-oss",
- "raphael-utils-path",
- "raphael-utils-path-uri",
- "raphael-utils-plugins",
- "raphael-utils-sandbox-summary",
- "raphael-utils-sleep-inhibitor",
- "raphael-utils-string",
- "raphael-windows-sandbox",
- "color-eyre",
- "core_test_support",
- "crossterm",
- "derive_more 2.1.1",
- "diffy",
- "dirs",
- "dunce",
- "image",
- "insta",
- "itertools 0.14.0",
- "lazy_static",
- "libc",
- "pathdiff",
- "pretty_assertions",
- "pulldown-cmark",
- "rand 0.9.3",
- "ratatui",
- "ratatui-macros",
- "regex-lite",
- "reqwest 0.12.28",
- "rmcp",
- "serde",
- "serde_json",
- "serial_test",
- "sha2 0.10.9",
- "shlex",
- "strum 0.27.2",
- "strum_macros 0.28.0",
- "supports-color 3.0.2",
- "syntect",
- "tempfile",
- "textwrap 0.16.2",
- "thiserror 2.0.18",
- "tokio",
- "tokio-stream",
- "tokio-util",
- "toml 0.9.11+spec-1.1.0",
- "tracing",
- "tracing-appender",
- "tracing-subscriber",
- "two-face",
- "unicode-segmentation",
- "unicode-width 0.2.1",
- "url",
- "urlencoding",
- "uuid",
- "vt100",
- "webbrowser",
- "which 8.0.0",
- "windows-sys 0.52.0",
- "winsplit",
- "wiremock",
-]
-
-[[package]]
-name = "raphael-uds"
-version = "0.0.0"
-dependencies = [
- "async-io",
- "pretty_assertions",
- "tempfile",
- "tokio",
- "tokio-util",
- "uds_windows",
-]
-
-[[package]]
-name = "raphael-utils-absolute-path"
-version = "0.0.0"
-dependencies = [
- "dirs",
- "dunce",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "tempfile",
- "ts-rs",
-]
-
-[[package]]
-name = "raphael-utils-approval-presets"
-version = "0.0.0"
-dependencies = [
- "raphael-protocol",
-]
-
-[[package]]
-name = "raphael-utils-cache"
-version = "0.0.0"
-dependencies = [
- "lru 0.16.3",
- "sha1 0.10.6",
- "tokio",
-]
-
-[[package]]
-name = "raphael-utils-cargo-bin"
-version = "0.0.0"
-dependencies = [
- "assert_cmd",
- "runfiles",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "raphael-utils-cli"
-version = "0.0.0"
-dependencies = [
- "clap",
- "raphael-protocol",
- "raphael-shell-command",
- "pretty_assertions",
- "serde",
- "toml 0.9.11+spec-1.1.0",
-]
-
-[[package]]
-name = "raphael-utils-elapsed"
-version = "0.0.0"
-
-[[package]]
-name = "raphael-utils-fuzzy-match"
-version = "0.0.0"
-
-[[package]]
-name = "raphael-utils-home-dir"
-version = "0.0.0"
-dependencies = [
- "raphael-utils-absolute-path",
- "dirs",
- "pretty_assertions",
- "tempfile",
-]
-
-[[package]]
-name = "raphael-utils-image"
-version = "0.0.0"
-dependencies = [
- "base64 0.22.1",
- "raphael-utils-cache",
- "divan",
- "image",
- "mime_guess",
- "thiserror 2.0.18",
- "tokio",
-]
-
-[[package]]
-name = "raphael-utils-json-to-toml"
-version = "0.0.0"
-dependencies = [
- "pretty_assertions",
- "serde_json",
- "toml 0.9.11+spec-1.1.0",
-]
-
-[[package]]
-name = "raphael-utils-oss"
-version = "0.0.0"
-dependencies = [
- "raphael-core",
- "raphael-lmstudio",
- "raphael-model-provider-info",
- "raphael-ollama",
-]
-
-[[package]]
-name = "raphael-utils-output-truncation"
-version = "0.0.0"
-dependencies = [
- "raphael-protocol",
- "raphael-utils-string",
- "pretty_assertions",
-]
-
-[[package]]
-name = "raphael-utils-path"
-version = "0.0.0"
-dependencies = [
- "raphael-utils-absolute-path",
- "dunce",
- "pretty_assertions",
- "tempfile",
-]
-
-[[package]]
-name = "raphael-utils-path-uri"
-version = "0.0.0"
-dependencies = [
- "base64 0.22.1",
- "raphael-utils-absolute-path",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "thiserror 2.0.18",
- "ts-rs",
- "url",
- "urlencoding",
-]
-
-[[package]]
-name = "raphael-utils-plugins"
-version = "0.0.0"
-dependencies = [
- "raphael-exec-server",
- "raphael-utils-absolute-path",
- "raphael-utils-path-uri",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
-]
-
-[[package]]
-name = "raphael-utils-pty"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "filedescriptor",
- "lazy_static",
- "libc",
- "log",
- "portable-pty",
- "pretty_assertions",
- "shared_library",
- "tokio",
- "winapi",
-]
-
-[[package]]
-name = "raphael-utils-readiness"
-version = "0.0.0"
-dependencies = [
- "assert_matches",
- "thiserror 2.0.18",
- "time",
- "tokio",
-]
-
-[[package]]
-name = "raphael-utils-rustls-provider"
-version = "0.0.0"
-dependencies = [
- "rustls",
-]
-
-[[package]]
-name = "raphael-utils-sandbox-summary"
-version = "0.0.0"
-dependencies = [
- "raphael-core",
- "raphael-model-provider-info",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "pretty_assertions",
-]
-
-[[package]]
-name = "raphael-utils-sleep-inhibitor"
-version = "0.0.0"
-dependencies = [
- "core-foundation 0.9.4",
- "libc",
- "tracing",
- "windows-sys 0.61.2",
-]
-
-[[package]]
-name = "raphael-utils-stream-parser"
-version = "0.0.0"
-dependencies = [
- "pretty_assertions",
-]
-
-[[package]]
-name = "raphael-utils-string"
-version = "0.0.0"
-dependencies = [
- "pretty_assertions",
- "regex-lite",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "raphael-utils-template"
-version = "0.0.0"
-dependencies = [
- "pretty_assertions",
-]
-
-[[package]]
-name = "raphael-v8-poc"
-version = "0.0.0"
-dependencies = [
- "pretty_assertions",
- "v8",
-]
-
-[[package]]
-name = "raphael-web-search-extension"
-version = "0.0.0"
-dependencies = [
- "raphael-api",
- "raphael-core",
- "raphael-extension-api",
- "raphael-login",
- "raphael-model-provider",
- "raphael-model-provider-info",
- "raphael-protocol",
- "raphael-tools",
- "http 1.4.0",
- "pretty_assertions",
- "schemars 0.8.22",
- "serde_json",
- "url",
-]
-
-[[package]]
-name = "raphael-windows-sandbox"
-version = "0.0.0"
-dependencies = [
- "anyhow",
- "base64 0.22.1",
- "chrono",
- "raphael-otel",
- "raphael-protocol",
- "raphael-utils-absolute-path",
- "raphael-utils-pty",
- "raphael-utils-string",
- "dirs-next",
- "dunce",
- "glob",
- "pretty_assertions",
- "rand 0.8.6",
- "serde",
- "serde_json",
- "tempfile",
- "tokio",
- "tracing-appender",
- "windows 0.58.0",
- "windows-sys 0.52.0",
-]
-
-[[package]]
 name = "color-eyre"
 version = "0.6.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4714,6 +2100,12 @@ dependencies = [
  "anyhow",
  "assert_cmd",
  "base64 0.22.1",
+ "ctor 0.6.3",
+ "futures",
+ "notify",
+ "opentelemetry",
+ "opentelemetry_sdk",
+ "pretty_assertions",
  "raphael-arg0",
  "raphael-config",
  "raphael-core",
@@ -4729,12 +2121,6 @@ dependencies = [
  "raphael-utils-absolute-path",
  "raphael-utils-cargo-bin",
  "raphael-utils-path-uri",
- "ctor 0.6.3",
- "futures",
- "notify",
- "opentelemetry",
- "opentelemetry_sdk",
- "pretty_assertions",
  "regex-lite",
  "reqwest 0.12.28",
  "serde_json",
@@ -9098,13 +6484,13 @@ name = "mcp_test_support"
 version = "0.0.0"
 dependencies = [
  "anyhow",
+ "core_test_support",
+ "os_info",
+ "pretty_assertions",
  "raphael-login",
  "raphael-mcp-server",
  "raphael-terminal-detection",
  "raphael-utils-cargo-bin",
- "core_test_support",
- "os_info",
- "pretty_assertions",
  "rmcp",
  "serde",
  "serde_json",
@@ -10265,9 +7651,9 @@ dependencies = [
 
 [[package]]
 name = "pkg-config"
-version = "0.3.32"
+version = "0.3.33"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7edddbd0b52d732b21ad9a5fab5c704c14cd949e5e9a1ec5929a24fded1b904c"
+checksum = "19f132c84eca552bf34cab8ec81f1c1dcc229b811638f9d283dceabe58c5569e"
 
 [[package]]
 name = "plist"
@@ -11219,6 +8605,2620 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "513962919efc330f829edb2535844d1b912b0fbe2ca165d613e4e8788bb05a5a"
 dependencies = [
  "rand_core 0.9.5",
+]
+
+[[package]]
+name = "raphael-agent-graph-store"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-protocol",
+ "raphael-state",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-agent-identity"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "base64 0.22.1",
+ "chrono",
+ "crypto_box",
+ "ed25519-dalek",
+ "jsonwebtoken",
+ "pretty_assertions",
+ "rand 0.9.3",
+ "raphael-protocol",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+]
+
+[[package]]
+name = "raphael-analytics"
+version = "0.0.0"
+dependencies = [
+ "os_info",
+ "pretty_assertions",
+ "raphael-app-server-protocol",
+ "raphael-git-utils",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-state",
+ "raphael-utils-absolute-path",
+ "serde",
+ "serde_json",
+ "sha1 0.10.6",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-ansi-escape"
+version = "0.0.0"
+dependencies = [
+ "ansi-to-tui",
+ "ratatui",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-api"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "assert_matches",
+ "async-channel",
+ "base64 0.22.1",
+ "bytes",
+ "chrono",
+ "eventsource-stream",
+ "futures",
+ "http 1.4.0",
+ "pretty_assertions",
+ "raphael-client",
+ "raphael-protocol",
+ "raphael-utils-rustls-provider",
+ "regex-lite",
+ "reqwest 0.12.28",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-test",
+ "tokio-tungstenite",
+ "tokio-util",
+ "tracing",
+ "tungstenite",
+ "url",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-app-server"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "app_test_support",
+ "axum",
+ "base64 0.22.1",
+ "chrono",
+ "clap",
+ "core_test_support",
+ "flate2",
+ "futures",
+ "hmac 0.12.1",
+ "opentelemetry",
+ "opentelemetry_sdk",
+ "pretty_assertions",
+ "raphael-analytics",
+ "raphael-app-server-protocol",
+ "raphael-app-server-transport",
+ "raphael-arg0",
+ "raphael-backend-client",
+ "raphael-chatgpt",
+ "raphael-cloud-config",
+ "raphael-config",
+ "raphael-connectors",
+ "raphael-core",
+ "raphael-core-plugins",
+ "raphael-exec-server",
+ "raphael-extension-api",
+ "raphael-external-agent-migration",
+ "raphael-external-agent-sessions",
+ "raphael-features",
+ "raphael-feedback",
+ "raphael-file-search",
+ "raphael-file-watcher",
+ "raphael-git-utils",
+ "raphael-goal-extension",
+ "raphael-guardian",
+ "raphael-home",
+ "raphael-hooks",
+ "raphael-image-generation-extension",
+ "raphael-login",
+ "raphael-mcp",
+ "raphael-mcp-extension",
+ "raphael-memories-extension",
+ "raphael-memories-write",
+ "raphael-model-provider",
+ "raphael-model-provider-info",
+ "raphael-models-manager",
+ "raphael-otel",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-rmcp-client",
+ "raphael-rollout",
+ "raphael-sandboxing",
+ "raphael-shell-command",
+ "raphael-skills-extension",
+ "raphael-state",
+ "raphael-thread-store",
+ "raphael-tools",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-cli",
+ "raphael-utils-json-to-toml",
+ "raphael-utils-path-uri",
+ "raphael-utils-pty",
+ "raphael-web-search-extension",
+ "raphael-windows-sandbox",
+ "reqwest 0.12.28",
+ "rmcp",
+ "serde",
+ "serde_json",
+ "serial_test",
+ "sha2 0.10.9",
+ "shlex",
+ "tar",
+ "tempfile",
+ "thiserror 2.0.18",
+ "time",
+ "tokio",
+ "tokio-tungstenite",
+ "tokio-util",
+ "toml 0.9.11+spec-1.1.0",
+ "toml_edit 0.24.0+spec-1.1.0",
+ "tracing",
+ "tracing-opentelemetry",
+ "tracing-subscriber",
+ "url",
+ "uuid",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-app-server-client"
+version = "0.0.0"
+dependencies = [
+ "futures",
+ "pretty_assertions",
+ "raphael-app-server",
+ "raphael-app-server-protocol",
+ "raphael-arg0",
+ "raphael-config",
+ "raphael-core",
+ "raphael-exec-server",
+ "raphael-feedback",
+ "raphael-protocol",
+ "raphael-uds",
+ "raphael-utils-absolute-path",
+ "raphael-utils-rustls-provider",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tokio-tungstenite",
+ "toml 0.9.11+spec-1.1.0",
+ "tracing",
+ "url",
+]
+
+[[package]]
+name = "raphael-app-server-daemon"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "futures",
+ "libc",
+ "pretty_assertions",
+ "raphael-app-server-protocol",
+ "raphael-app-server-transport",
+ "raphael-uds",
+ "raphael-utils-home-dir",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "tokio",
+ "tokio-tungstenite",
+]
+
+[[package]]
+name = "raphael-app-server-protocol"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "inventory",
+ "pretty_assertions",
+ "raphael-experimental-api-macros",
+ "raphael-protocol",
+ "raphael-shell-command",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-path-uri",
+ "rmcp",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "serde_with",
+ "similar",
+ "strum_macros 0.28.0",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tracing",
+ "ts-rs",
+ "uuid",
+]
+
+[[package]]
+name = "raphael-app-server-test-client"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "pretty_assertions",
+ "raphael-app-server-protocol",
+ "raphael-core",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-utils-cli",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+ "tungstenite",
+ "url",
+ "uuid",
+]
+
+[[package]]
+name = "raphael-app-server-transport"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "axum",
+ "base64 0.22.1",
+ "chrono",
+ "clap",
+ "constant_time_eq 0.3.1",
+ "futures",
+ "gethostname",
+ "hmac 0.12.1",
+ "httpdate",
+ "jsonwebtoken",
+ "owo-colors",
+ "pretty_assertions",
+ "rand 0.9.3",
+ "raphael-api",
+ "raphael-app-server-protocol",
+ "raphael-config",
+ "raphael-core",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-protocol",
+ "raphael-state",
+ "raphael-uds",
+ "raphael-utils-absolute-path",
+ "raphael-utils-rustls-provider",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "time",
+ "tokio",
+ "tokio-tungstenite",
+ "tokio-util",
+ "tracing",
+ "url",
+ "uuid",
+]
+
+[[package]]
+name = "raphael-apply-patch"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "assert_cmd",
+ "assert_matches",
+ "pretty_assertions",
+ "raphael-exec-server",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-path-uri",
+ "similar",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tree-sitter",
+ "tree-sitter-bash",
+]
+
+[[package]]
+name = "raphael-arg0"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "dotenvy",
+ "pretty_assertions",
+ "raphael-apply-patch",
+ "raphael-exec-server",
+ "raphael-install-context",
+ "raphael-linux-sandbox",
+ "raphael-sandboxing",
+ "raphael-shell-escalation",
+ "raphael-utils-absolute-path",
+ "raphael-utils-home-dir",
+ "raphael-windows-sandbox",
+ "tempfile",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-async-utils"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "tokio",
+ "tokio-util",
+]
+
+[[package]]
+name = "raphael-aws-auth"
+version = "0.0.0"
+dependencies = [
+ "aws-config",
+ "aws-credential-types",
+ "aws-sigv4",
+ "aws-types",
+ "bytes",
+ "http 1.4.0",
+ "pretty_assertions",
+ "thiserror 2.0.18",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-backend-client"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-backend-openapi-models",
+ "raphael-client",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-protocol",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "raphael-backend-openapi-models"
+version = "0.0.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "serde_with",
+]
+
+[[package]]
+name = "raphael-bwrap"
+version = "0.0.0"
+dependencies = [
+ "cc",
+ "libc",
+ "pkg-config",
+]
+
+[[package]]
+name = "raphael-chatgpt"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "pretty_assertions",
+ "raphael-connectors",
+ "raphael-core",
+ "raphael-git-utils",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-plugin",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-cli",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-cli"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "app_test_support",
+ "assert_cmd",
+ "assert_matches",
+ "clap",
+ "clap_complete",
+ "crossterm",
+ "http 1.4.0",
+ "insta",
+ "libc",
+ "os_info",
+ "owo-colors",
+ "predicates",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-app-server",
+ "raphael-app-server-daemon",
+ "raphael-app-server-protocol",
+ "raphael-app-server-test-client",
+ "raphael-arg0",
+ "raphael-chatgpt",
+ "raphael-cloud-tasks",
+ "raphael-config",
+ "raphael-core",
+ "raphael-core-plugins",
+ "raphael-exec",
+ "raphael-exec-server",
+ "raphael-execpolicy",
+ "raphael-features",
+ "raphael-git-utils",
+ "raphael-home",
+ "raphael-install-context",
+ "raphael-login",
+ "raphael-mcp",
+ "raphael-mcp-server",
+ "raphael-memories-write",
+ "raphael-model-provider",
+ "raphael-models-manager",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-responses-api-proxy",
+ "raphael-rmcp-client",
+ "raphael-rollout",
+ "raphael-rollout-trace",
+ "raphael-sandboxing",
+ "raphael-state",
+ "raphael-stdio-to-uds",
+ "raphael-terminal-detection",
+ "raphael-tui",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-cli",
+ "raphael-utils-path",
+ "raphael-windows-sandbox",
+ "regex-lite",
+ "serde",
+ "serde_json",
+ "sqlx",
+ "supports-color 3.0.2",
+ "sys-locale",
+ "tempfile",
+ "tokio",
+ "toml 0.9.11+spec-1.1.0",
+ "tracing",
+ "tracing-appender",
+ "tracing-subscriber",
+ "unicode-segmentation",
+ "url",
+ "which 8.0.0",
+ "windows-sys 0.52.0",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-client"
+version = "0.0.0"
+dependencies = [
+ "bytes",
+ "eventsource-stream",
+ "futures",
+ "http 1.4.0",
+ "opentelemetry",
+ "opentelemetry_sdk",
+ "pretty_assertions",
+ "rand 0.9.3",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-rustls-provider",
+ "rcgen",
+ "reqwest 0.12.28",
+ "rustls",
+ "rustls-native-certs",
+ "rustls-pki-types",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "system-configuration",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tracing",
+ "tracing-opentelemetry",
+ "tracing-subscriber",
+ "windows-sys 0.52.0",
+ "zstd 0.13.3",
+]
+
+[[package]]
+name = "raphael-cloud-config"
+version = "0.0.0"
+dependencies = [
+ "base64 0.22.1",
+ "chrono",
+ "hmac 0.12.1",
+ "pretty_assertions",
+ "raphael-agent-identity",
+ "raphael-backend-client",
+ "raphael-config",
+ "raphael-core",
+ "raphael-login",
+ "raphael-otel",
+ "raphael-protocol",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-cloud-tasks"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "clap",
+ "crossterm",
+ "owo-colors",
+ "pretty_assertions",
+ "raphael-client",
+ "raphael-cloud-tasks-client",
+ "raphael-cloud-tasks-mock-client",
+ "raphael-core",
+ "raphael-git-utils",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-tui",
+ "raphael-utils-cli",
+ "ratatui",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+ "supports-color 3.0.2",
+ "tokio",
+ "tokio-stream",
+ "tracing",
+ "tracing-subscriber",
+ "unicode-width 0.2.1",
+]
+
+[[package]]
+name = "raphael-cloud-tasks-client"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "raphael-api",
+ "raphael-backend-client",
+ "raphael-git-utils",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "raphael-cloud-tasks-mock-client"
+version = "0.0.0"
+dependencies = [
+ "chrono",
+ "diffy",
+ "raphael-cloud-tasks-client",
+]
+
+[[package]]
+name = "raphael-code-mode"
+version = "0.0.0"
+dependencies = [
+ "deno_core_icudata",
+ "futures",
+ "pretty_assertions",
+ "raphael-code-mode-protocol",
+ "raphael-protocol",
+ "serde_json",
+ "tokio",
+ "tokio-util",
+ "tracing",
+ "v8",
+]
+
+[[package]]
+name = "raphael-code-mode-host"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "pretty_assertions",
+ "raphael-code-mode",
+ "raphael-code-mode-protocol",
+ "raphael-protocol",
+ "raphael-utils-cargo-bin",
+ "serde_json",
+ "tokio",
+ "tokio-util",
+]
+
+[[package]]
+name = "raphael-code-mode-protocol"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-protocol",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tokio-util",
+]
+
+[[package]]
+name = "raphael-collaboration-mode-templates"
+version = "0.0.0"
+
+[[package]]
+name = "raphael-config"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "base64 0.22.1",
+ "core-foundation 0.9.4",
+ "dns-lookup",
+ "dunce",
+ "futures",
+ "gethostname",
+ "indexmap 2.14.0",
+ "libc",
+ "multimap",
+ "pretty_assertions",
+ "prost 0.14.3",
+ "raphael-execpolicy",
+ "raphael-features",
+ "raphael-file-system",
+ "raphael-git-utils",
+ "raphael-model-provider-info",
+ "raphael-network-proxy",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path",
+ "raphael-utils-path-uri",
+ "regex-lite",
+ "schemars 0.8.22",
+ "serde",
+ "serde_ignored",
+ "serde_json",
+ "serde_path_to_error",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-stream",
+ "toml 0.9.11+spec-1.1.0",
+ "toml_edit 0.24.0+spec-1.1.0",
+ "tonic",
+ "tonic-prost",
+ "tonic-prost-build",
+ "tracing",
+ "wildmatch",
+ "winapi-util",
+ "windows-sys 0.52.0",
+]
+
+[[package]]
+name = "raphael-connectors"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "indexmap 2.14.0",
+ "pretty_assertions",
+ "raphael-config",
+ "raphael-plugin",
+ "serde",
+ "serde_json",
+ "sha1 0.10.6",
+ "tempfile",
+ "tokio",
+ "tracing",
+ "urlencoding",
+]
+
+[[package]]
+name = "raphael-connectors-extension"
+version = "0.0.0"
+dependencies = [
+ "raphael-connectors",
+ "raphael-core-plugins",
+ "raphael-plugin",
+ "raphael-utils-path-uri",
+ "serde_json",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "raphael-context-fragments"
+version = "0.0.0"
+dependencies = [
+ "raphael-protocol",
+ "raphael-utils-string",
+]
+
+[[package]]
+name = "raphael-core"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "arc-swap",
+ "assert_cmd",
+ "assert_matches",
+ "async-channel",
+ "base64 0.22.1",
+ "bm25",
+ "chrono",
+ "clap",
+ "core_test_support",
+ "csv",
+ "ctor 0.6.3",
+ "dirs",
+ "dunce",
+ "eventsource-stream",
+ "futures",
+ "http 1.4.0",
+ "iana-time-zone",
+ "image",
+ "indexmap 2.14.0",
+ "insta",
+ "libc",
+ "maplit",
+ "once_cell",
+ "openssl-sys",
+ "opentelemetry",
+ "opentelemetry_sdk",
+ "predicates",
+ "pretty_assertions",
+ "rand 0.9.3",
+ "raphael-agent-graph-store",
+ "raphael-analytics",
+ "raphael-api",
+ "raphael-app-server-protocol",
+ "raphael-apply-patch",
+ "raphael-async-utils",
+ "raphael-code-mode",
+ "raphael-config",
+ "raphael-connectors",
+ "raphael-context-fragments",
+ "raphael-core-plugins",
+ "raphael-core-skills",
+ "raphael-exec-server",
+ "raphael-execpolicy",
+ "raphael-extension-api",
+ "raphael-features",
+ "raphael-feedback",
+ "raphael-file-system",
+ "raphael-git-utils",
+ "raphael-home",
+ "raphael-hooks",
+ "raphael-image-generation-extension",
+ "raphael-install-context",
+ "raphael-login",
+ "raphael-mcp",
+ "raphael-memories-read",
+ "raphael-model-provider",
+ "raphael-model-provider-info",
+ "raphael-models-manager",
+ "raphael-network-proxy",
+ "raphael-otel",
+ "raphael-plugin",
+ "raphael-prompts",
+ "raphael-protocol",
+ "raphael-response-debug-context",
+ "raphael-rmcp-client",
+ "raphael-rollout",
+ "raphael-rollout-trace",
+ "raphael-sandboxing",
+ "raphael-shell-command",
+ "raphael-shell-escalation",
+ "raphael-state",
+ "raphael-terminal-detection",
+ "raphael-test-binary-support",
+ "raphael-thread-store",
+ "raphael-tools",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cache",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-home-dir",
+ "raphael-utils-image",
+ "raphael-utils-output-truncation",
+ "raphael-utils-path",
+ "raphael-utils-path-uri",
+ "raphael-utils-plugins",
+ "raphael-utils-pty",
+ "raphael-utils-stream-parser",
+ "raphael-utils-string",
+ "raphael-web-search-extension",
+ "raphael-windows-sandbox",
+ "regex-lite",
+ "reqwest 0.12.28",
+ "rmcp",
+ "serde",
+ "serde_json",
+ "serial_test",
+ "sha1 0.10.6",
+ "shlex",
+ "similar",
+ "tempfile",
+ "test-case",
+ "test-log",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-tungstenite",
+ "tokio-util",
+ "toml 0.9.11+spec-1.1.0",
+ "toml_edit 0.24.0+spec-1.1.0",
+ "tracing",
+ "tracing-opentelemetry",
+ "tracing-subscriber",
+ "tracing-test",
+ "url",
+ "uuid",
+ "walkdir",
+ "which 8.0.0",
+ "whoami 1.6.1",
+ "wiremock",
+ "zstd 0.13.3",
+]
+
+[[package]]
+name = "raphael-core-api"
+version = "0.0.0"
+dependencies = [
+ "raphael-analytics",
+ "raphael-app-server-protocol",
+ "raphael-arg0",
+ "raphael-config",
+ "raphael-core",
+ "raphael-exec-server",
+ "raphael-extension-api",
+ "raphael-features",
+ "raphael-home",
+ "raphael-login",
+ "raphael-model-provider-info",
+ "raphael-models-manager",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+]
+
+[[package]]
+name = "raphael-core-plugins"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "dirs",
+ "flate2",
+ "libc",
+ "pretty_assertions",
+ "raphael-analytics",
+ "raphael-app-server-protocol",
+ "raphael-config",
+ "raphael-connectors",
+ "raphael-core-skills",
+ "raphael-exec-server",
+ "raphael-git-utils",
+ "raphael-hooks",
+ "raphael-login",
+ "raphael-mcp",
+ "raphael-model-provider",
+ "raphael-otel",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-tools",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path",
+ "raphael-utils-path-uri",
+ "raphael-utils-plugins",
+ "regex",
+ "reqwest 0.12.28",
+ "semver",
+ "serde",
+ "serde_json",
+ "tar",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "toml 0.9.11+spec-1.1.0",
+ "tracing",
+ "tracing-subscriber",
+ "tracing-test",
+ "url",
+ "wiremock",
+ "zip 2.4.2",
+]
+
+[[package]]
+name = "raphael-core-skills"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "dirs",
+ "dunce",
+ "futures",
+ "pretty_assertions",
+ "raphael-analytics",
+ "raphael-config",
+ "raphael-context-fragments",
+ "raphael-exec-server",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-shell-command",
+ "raphael-skills",
+ "raphael-utils-absolute-path",
+ "raphael-utils-output-truncation",
+ "raphael-utils-path-uri",
+ "raphael-utils-plugins",
+ "serde",
+ "serde_json",
+ "serde_yaml",
+ "shlex",
+ "tempfile",
+ "tokio",
+ "toml 0.9.11+spec-1.1.0",
+ "tracing",
+ "zip 2.4.2",
+]
+
+[[package]]
+name = "raphael-exec"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "assert_cmd",
+ "clap",
+ "core_test_support",
+ "libc",
+ "opentelemetry",
+ "opentelemetry_sdk",
+ "owo-colors",
+ "predicates",
+ "pretty_assertions",
+ "raphael-app-server-client",
+ "raphael-app-server-protocol",
+ "raphael-apply-patch",
+ "raphael-arg0",
+ "raphael-cloud-config",
+ "raphael-config",
+ "raphael-core",
+ "raphael-feedback",
+ "raphael-git-utils",
+ "raphael-login",
+ "raphael-model-provider-info",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-cli",
+ "raphael-utils-oss",
+ "raphael-utils-sandbox-summary",
+ "serde",
+ "serde_json",
+ "supports-color 3.0.2",
+ "tempfile",
+ "tokio",
+ "tracing",
+ "tracing-opentelemetry",
+ "tracing-subscriber",
+ "ts-rs",
+ "uuid",
+ "walkdir",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-exec-server"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "arc-swap",
+ "axum",
+ "base64 0.22.1",
+ "bytes",
+ "clatter",
+ "ctor 0.6.3",
+ "futures",
+ "http 1.4.0",
+ "libc",
+ "opentelemetry",
+ "opentelemetry_sdk",
+ "pretty_assertions",
+ "prost 0.14.3",
+ "raphael-api",
+ "raphael-client",
+ "raphael-exec-server-protocol",
+ "raphael-file-system",
+ "raphael-network-proxy",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-sandboxing",
+ "raphael-test-binary-support",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path-uri",
+ "raphael-utils-pty",
+ "raphael-utils-rustls-provider",
+ "rcgen",
+ "reqwest 0.12.28",
+ "rustls",
+ "serde",
+ "serde_json",
+ "serial_test",
+ "tempfile",
+ "test-case",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-tungstenite",
+ "tokio-util",
+ "toml 0.9.11+spec-1.1.0",
+ "tracing",
+ "tracing-opentelemetry",
+ "tracing-subscriber",
+ "uuid",
+ "windows-sys 0.52.0",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-exec-server-protocol"
+version = "0.0.0"
+dependencies = [
+ "base64 0.22.1",
+ "pretty_assertions",
+ "raphael-file-system",
+ "raphael-network-proxy",
+ "raphael-protocol",
+ "raphael-shell-command",
+ "raphael-utils-path-uri",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "raphael-execpolicy"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "multimap",
+ "pretty_assertions",
+ "raphael-utils-absolute-path",
+ "serde",
+ "serde_json",
+ "shlex",
+ "starlark",
+ "tempfile",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "raphael-execpolicy-legacy"
+version = "0.0.0"
+dependencies = [
+ "allocative",
+ "anyhow",
+ "clap",
+ "derive_more 2.1.1",
+ "env_logger",
+ "log",
+ "multimap",
+ "path-absolutize",
+ "regex-lite",
+ "serde",
+ "serde_json",
+ "serde_with",
+ "starlark",
+ "tempfile",
+]
+
+[[package]]
+name = "raphael-experimental-api-macros"
+version = "0.0.0"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.117",
+]
+
+[[package]]
+name = "raphael-extension-api"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-config",
+ "raphael-context-fragments",
+ "raphael-protocol",
+ "raphael-tools",
+ "raphael-utils-absolute-path",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-external-agent-migration"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-hooks",
+ "serde_json",
+ "serde_yaml",
+ "tempfile",
+ "toml 0.9.11+spec-1.1.0",
+]
+
+[[package]]
+name = "raphael-external-agent-sessions"
+version = "0.0.0"
+dependencies = [
+ "chrono",
+ "raphael-app-server-protocol",
+ "raphael-protocol",
+ "raphael-utils-output-truncation",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+]
+
+[[package]]
+name = "raphael-features"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-otel",
+ "raphael-protocol",
+ "schemars 0.8.22",
+ "serde",
+ "toml 0.9.11+spec-1.1.0",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-feedback"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "pretty_assertions",
+ "raphael-login",
+ "raphael-protocol",
+ "sentry",
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
+name = "raphael-file-search"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "crossbeam-channel",
+ "ignore",
+ "nucleo",
+ "pretty_assertions",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-file-system"
+version = "0.0.0"
+dependencies = [
+ "bytes",
+ "futures",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path-uri",
+ "serde",
+]
+
+[[package]]
+name = "raphael-file-watcher"
+version = "0.0.0"
+dependencies = [
+ "notify",
+ "pretty_assertions",
+ "tempfile",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-git-utils"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "futures",
+ "gix",
+ "once_cell",
+ "pretty_assertions",
+ "raphael-file-system",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path-uri",
+ "regex",
+ "schemars 0.8.22",
+ "serde",
+ "similar",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "ts-rs",
+ "walkdir",
+]
+
+[[package]]
+name = "raphael-goal-extension"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "pretty_assertions",
+ "raphael-analytics",
+ "raphael-core",
+ "raphael-extension-api",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-state",
+ "raphael-tools",
+ "raphael-utils-template",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-guardian"
+version = "0.0.0"
+dependencies = [
+ "raphael-core",
+ "raphael-extension-api",
+ "raphael-protocol",
+]
+
+[[package]]
+name = "raphael-home"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-extension-api",
+ "raphael-utils-absolute-path",
+ "tempfile",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-hooks"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "futures",
+ "pretty_assertions",
+ "raphael-config",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-output-truncation",
+ "regex",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
+name = "raphael-image-generation-extension"
+version = "0.0.0"
+dependencies = [
+ "base64 0.22.1",
+ "http 1.4.0",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-core",
+ "raphael-exec-server",
+ "raphael-extension-api",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-model-provider-info",
+ "raphael-protocol",
+ "raphael-tools",
+ "raphael-utils-absolute-path",
+ "raphael-utils-image",
+ "raphael-utils-path-uri",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-install-context"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-utils-absolute-path",
+ "raphael-utils-home-dir",
+ "tempfile",
+]
+
+[[package]]
+name = "raphael-keyring-store"
+version = "0.0.0"
+dependencies = [
+ "keyring",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-linux-sandbox"
+version = "0.0.0"
+dependencies = [
+ "clap",
+ "globset",
+ "landlock",
+ "libc",
+ "pretty_assertions",
+ "raphael-core",
+ "raphael-install-context",
+ "raphael-process-hardening",
+ "raphael-protocol",
+ "raphael-sandboxing",
+ "raphael-utils-absolute-path",
+ "seccompiler",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "tokio",
+ "url",
+]
+
+[[package]]
+name = "raphael-lmstudio"
+version = "0.0.0"
+dependencies = [
+ "raphael-core",
+ "raphael-model-provider-info",
+ "reqwest 0.12.28",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "which 8.0.0",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-login"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "base64 0.22.1",
+ "chrono",
+ "core_test_support",
+ "jsonwebtoken",
+ "keyring",
+ "once_cell",
+ "os_info",
+ "pretty_assertions",
+ "rand 0.9.3",
+ "raphael-agent-identity",
+ "raphael-client",
+ "raphael-config",
+ "raphael-keyring-store",
+ "raphael-model-provider-info",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-secrets",
+ "raphael-terminal-detection",
+ "raphael-utils-template",
+ "regex-lite",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+ "serial_test",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tiny_http",
+ "tokio",
+ "tracing",
+ "url",
+ "urlencoding",
+ "webbrowser",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-mcp"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "arc-swap",
+ "async-channel",
+ "futures",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-async-utils",
+ "raphael-config",
+ "raphael-connectors",
+ "raphael-exec-server",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-otel",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-rmcp-client",
+ "raphael-utils-path-uri",
+ "raphael-utils-plugins",
+ "regex-lite",
+ "rmcp",
+ "serde",
+ "serde_json",
+ "sha1 0.10.6",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-util",
+ "tracing",
+ "url",
+]
+
+[[package]]
+name = "raphael-mcp-extension"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-config",
+ "raphael-connectors-extension",
+ "raphael-core",
+ "raphael-core-plugins",
+ "raphael-exec-server",
+ "raphael-extension-api",
+ "raphael-features",
+ "raphael-login",
+ "raphael-mcp",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path-uri",
+ "serde_json",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-mcp-server"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "core_test_support",
+ "mcp_test_support",
+ "os_info",
+ "pretty_assertions",
+ "raphael-arg0",
+ "raphael-config",
+ "raphael-core",
+ "raphael-exec-server",
+ "raphael-extension-api",
+ "raphael-home",
+ "raphael-login",
+ "raphael-protocol",
+ "raphael-shell-command",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cli",
+ "raphael-utils-json-to-toml",
+ "rmcp",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "shlex",
+ "tempfile",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-memories-extension"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-core",
+ "raphael-extension-api",
+ "raphael-features",
+ "raphael-otel",
+ "raphael-tools",
+ "raphael-utils-absolute-path",
+ "raphael-utils-output-truncation",
+ "raphael-utils-template",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-memories-read"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-protocol",
+ "raphael-shell-command",
+ "raphael-utils-absolute-path",
+]
+
+[[package]]
+name = "raphael-memories-write"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "core_test_support",
+ "futures",
+ "pretty_assertions",
+ "raphael-backend-client",
+ "raphael-config",
+ "raphael-core",
+ "raphael-features",
+ "raphael-git-utils",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-model-provider-info",
+ "raphael-models-manager",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-rollout",
+ "raphael-rollout-trace",
+ "raphael-secrets",
+ "raphael-state",
+ "raphael-terminal-detection",
+ "raphael-utils-absolute-path",
+ "raphael-utils-output-truncation",
+ "raphael-utils-template",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tracing",
+ "uuid",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-message-history"
+version = "0.0.0"
+dependencies = [
+ "memchr",
+ "pretty_assertions",
+ "raphael-config",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-model-provider"
+version = "0.0.0"
+dependencies = [
+ "http 1.4.0",
+ "pretty_assertions",
+ "raphael-agent-identity",
+ "raphael-api",
+ "raphael-aws-auth",
+ "raphael-client",
+ "raphael-feedback",
+ "raphael-login",
+ "raphael-model-provider-info",
+ "raphael-models-manager",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-response-debug-context",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-model-provider-info"
+version = "0.0.0"
+dependencies = [
+ "http 1.4.0",
+ "maplit",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "schemars 0.8.22",
+ "serde",
+ "tempfile",
+ "toml 0.9.11+spec-1.1.0",
+]
+
+[[package]]
+name = "raphael-models-manager"
+version = "0.0.0"
+dependencies = [
+ "chrono",
+ "pretty_assertions",
+ "raphael-collaboration-mode-templates",
+ "raphael-login",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-utils-output-truncation",
+ "raphael-utils-template",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-network-proxy"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "base64 0.22.1",
+ "chrono",
+ "clap",
+ "globset",
+ "pretty_assertions",
+ "rama-core",
+ "rama-http",
+ "rama-http-backend",
+ "rama-net",
+ "rama-socks5",
+ "rama-tcp",
+ "rama-tls-rustls",
+ "rama-unix",
+ "rand 0.9.3",
+ "raphael-utils-absolute-path",
+ "raphael-utils-home-dir",
+ "raphael-utils-rustls-provider",
+ "rustls-native-certs",
+ "schannel",
+ "security-framework 3.5.1",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.18",
+ "time",
+ "tokio",
+ "tracing",
+ "url",
+]
+
+[[package]]
+name = "raphael-ollama"
+version = "0.0.0"
+dependencies = [
+ "assert_matches",
+ "async-stream",
+ "bytes",
+ "futures",
+ "memchr",
+ "pretty_assertions",
+ "raphael-core",
+ "raphael-model-provider-info",
+ "reqwest 0.12.28",
+ "semver",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-otel"
+version = "0.0.0"
+dependencies = [
+ "chrono",
+ "eventsource-stream",
+ "gethostname",
+ "http 1.4.0",
+ "opentelemetry",
+ "opentelemetry-appender-tracing",
+ "opentelemetry-otlp",
+ "opentelemetry-semantic-conventions",
+ "opentelemetry_sdk",
+ "os_info",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-string",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+ "strum_macros 0.28.0",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-tungstenite",
+ "tracing",
+ "tracing-opentelemetry",
+ "tracing-subscriber",
+]
+
+[[package]]
+name = "raphael-plugin"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-config",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path-uri",
+ "raphael-utils-plugins",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "raphael-process-hardening"
+version = "0.0.0"
+dependencies = [
+ "libc",
+ "pretty_assertions",
+]
+
+[[package]]
+name = "raphael-prompts"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "pretty_assertions",
+ "raphael-context-fragments",
+ "raphael-execpolicy",
+ "raphael-git-utils",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-template",
+]
+
+[[package]]
+name = "raphael-protocol"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chardetng",
+ "chrono",
+ "encoding_rs",
+ "globset",
+ "http 1.4.0",
+ "icu_decimal",
+ "icu_locale_core",
+ "icu_provider",
+ "landlock",
+ "pretty_assertions",
+ "quick-xml",
+ "raphael-async-utils",
+ "raphael-execpolicy",
+ "raphael-network-proxy",
+ "raphael-utils-absolute-path",
+ "raphael-utils-image",
+ "raphael-utils-path-uri",
+ "raphael-utils-string",
+ "reqwest 0.12.28",
+ "schemars 0.8.22",
+ "seccompiler",
+ "serde",
+ "serde_json",
+ "serde_with",
+ "strum 0.27.2",
+ "strum_macros 0.28.0",
+ "sys-locale",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tracing",
+ "ts-rs",
+ "uuid",
+ "wildmatch",
+]
+
+[[package]]
+name = "raphael-realtime-webrtc"
+version = "0.0.0"
+dependencies = [
+ "libwebrtc",
+ "thiserror 2.0.18",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-response-debug-context"
+version = "0.0.0"
+dependencies = [
+ "base64 0.22.1",
+ "http 1.4.0",
+ "pretty_assertions",
+ "raphael-api",
+ "serde_json",
+]
+
+[[package]]
+name = "raphael-responses-api-proxy"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "ctor 0.6.3",
+ "libc",
+ "pretty_assertions",
+ "raphael-process-hardening",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+ "tiny_http",
+ "zeroize",
+]
+
+[[package]]
+name = "raphael-rmcp-client"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "axum",
+ "base64 0.22.1",
+ "bytes",
+ "futures",
+ "keyring",
+ "memchr",
+ "oauth2",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-config",
+ "raphael-exec-server",
+ "raphael-keyring-store",
+ "raphael-protocol",
+ "raphael-secrets",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-home-dir",
+ "raphael-utils-path-uri",
+ "raphael-utils-pty",
+ "reqwest 0.13.4",
+ "rmcp",
+ "serde",
+ "serde_json",
+ "serial_test",
+ "sha2 0.10.9",
+ "sse-stream",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tiny_http",
+ "tokio",
+ "tracing",
+ "urlencoding",
+ "webbrowser",
+ "which 8.0.0",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-rollout"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "pretty_assertions",
+ "raphael-file-search",
+ "raphael-git-utils",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-state",
+ "raphael-utils-path",
+ "regex",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "time",
+ "tokio",
+ "tracing",
+ "uuid",
+ "zstd 0.13.3",
+]
+
+[[package]]
+name = "raphael-rollout-trace"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "http 1.4.0",
+ "pretty_assertions",
+ "raphael-code-mode",
+ "raphael-protocol",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
+name = "raphael-sandboxing"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "dunce",
+ "libc",
+ "pretty_assertions",
+ "raphael-network-proxy",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-home-dir",
+ "raphael-utils-path-uri",
+ "raphael-windows-sandbox",
+ "regex-lite",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tracing",
+ "url",
+ "which 8.0.0",
+]
+
+[[package]]
+name = "raphael-secrets"
+version = "0.0.0"
+dependencies = [
+ "age",
+ "anyhow",
+ "base64 0.22.1",
+ "keyring",
+ "pretty_assertions",
+ "rand 0.9.3",
+ "raphael-git-utils",
+ "raphael-keyring-store",
+ "regex",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-shell-command"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "base64 0.22.1",
+ "libc",
+ "once_cell",
+ "pretty_assertions",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "regex",
+ "serde",
+ "serde_json",
+ "shlex",
+ "tree-sitter",
+ "tree-sitter-bash",
+ "url",
+ "which 8.0.0",
+]
+
+[[package]]
+name = "raphael-shell-escalation"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "libc",
+ "pretty_assertions",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "serde",
+ "serde_json",
+ "socket2 0.6.3",
+ "tempfile",
+ "tokio",
+ "tokio-util",
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
+name = "raphael-skills"
+version = "0.0.0"
+dependencies = [
+ "include_dir",
+ "raphael-utils-absolute-path",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "raphael-skills-extension"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-core-skills",
+ "raphael-exec-server",
+ "raphael-extension-api",
+ "raphael-mcp",
+ "raphael-protocol",
+ "raphael-tools",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path-uri",
+ "raphael-utils-string",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "url",
+]
+
+[[package]]
+name = "raphael-state"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "chrono",
+ "clap",
+ "dirs",
+ "libsqlite3-sys",
+ "log",
+ "owo-colors",
+ "pretty_assertions",
+ "raphael-git-utils",
+ "raphael-protocol",
+ "serde",
+ "serde_json",
+ "sqlx",
+ "strum 0.27.2",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+ "uuid",
+]
+
+[[package]]
+name = "raphael-stdio-to-uds"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "pretty_assertions",
+ "raphael-uds",
+ "raphael-utils-cargo-bin",
+ "tempfile",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-terminal-detection"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-test-binary-support"
+version = "0.0.0"
+dependencies = [
+ "raphael-arg0",
+ "tempfile",
+]
+
+[[package]]
+name = "raphael-thread-manager-sample"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "raphael-core-api",
+ "serde_json",
+ "tracing",
+]
+
+[[package]]
+name = "raphael-thread-store"
+version = "0.0.0"
+dependencies = [
+ "chrono",
+ "pretty_assertions",
+ "raphael-git-utils",
+ "raphael-install-context",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-rollout",
+ "raphael-state",
+ "raphael-utils-path",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "thiserror 2.0.18",
+ "tokio",
+ "tracing",
+ "uuid",
+]
+
+[[package]]
+name = "raphael-tools"
+version = "0.0.0"
+dependencies = [
+ "jsonptr",
+ "pretty_assertions",
+ "raphael-code-mode",
+ "raphael-connectors",
+ "raphael-features",
+ "raphael-file-system",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-output-truncation",
+ "raphael-utils-pty",
+ "raphael-utils-string",
+ "rmcp",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.18",
+ "tracing",
+ "urlencoding",
+]
+
+[[package]]
+name = "raphael-tui"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "app_test_support",
+ "arboard",
+ "assert_matches",
+ "base64 0.22.1",
+ "chrono",
+ "clap",
+ "color-eyre",
+ "core_test_support",
+ "crossterm",
+ "derive_more 2.1.1",
+ "diffy",
+ "dirs",
+ "dunce",
+ "image",
+ "insta",
+ "itertools 0.14.0",
+ "lazy_static",
+ "libc",
+ "pathdiff",
+ "pretty_assertions",
+ "pulldown-cmark",
+ "rand 0.9.3",
+ "raphael-ansi-escape",
+ "raphael-app-server-client",
+ "raphael-app-server-protocol",
+ "raphael-arg0",
+ "raphael-cli",
+ "raphael-cloud-config",
+ "raphael-config",
+ "raphael-connectors",
+ "raphael-core-plugins",
+ "raphael-core-skills",
+ "raphael-exec-server",
+ "raphael-features",
+ "raphael-feedback",
+ "raphael-file-search",
+ "raphael-git-utils",
+ "raphael-install-context",
+ "raphael-login",
+ "raphael-mcp",
+ "raphael-message-history",
+ "raphael-model-provider",
+ "raphael-model-provider-info",
+ "raphael-models-manager",
+ "raphael-otel",
+ "raphael-plugin",
+ "raphael-protocol",
+ "raphael-rollout",
+ "raphael-sandboxing",
+ "raphael-shell-command",
+ "raphael-state",
+ "raphael-terminal-detection",
+ "raphael-utils-absolute-path",
+ "raphael-utils-approval-presets",
+ "raphael-utils-cargo-bin",
+ "raphael-utils-cli",
+ "raphael-utils-elapsed",
+ "raphael-utils-fuzzy-match",
+ "raphael-utils-home-dir",
+ "raphael-utils-oss",
+ "raphael-utils-path",
+ "raphael-utils-path-uri",
+ "raphael-utils-plugins",
+ "raphael-utils-sandbox-summary",
+ "raphael-utils-sleep-inhibitor",
+ "raphael-utils-string",
+ "raphael-windows-sandbox",
+ "ratatui",
+ "ratatui-macros",
+ "regex-lite",
+ "reqwest 0.12.28",
+ "rmcp",
+ "serde",
+ "serde_json",
+ "serial_test",
+ "sha2 0.10.9",
+ "shlex",
+ "strum 0.27.2",
+ "strum_macros 0.28.0",
+ "supports-color 3.0.2",
+ "syntect",
+ "tempfile",
+ "textwrap 0.16.2",
+ "thiserror 2.0.18",
+ "tokio",
+ "tokio-stream",
+ "tokio-util",
+ "toml 0.9.11+spec-1.1.0",
+ "tracing",
+ "tracing-appender",
+ "tracing-subscriber",
+ "two-face",
+ "unicode-segmentation",
+ "unicode-width 0.2.1",
+ "url",
+ "urlencoding",
+ "uuid",
+ "vt100",
+ "webbrowser",
+ "which 8.0.0",
+ "windows-sys 0.52.0",
+ "winsplit",
+ "wiremock",
+]
+
+[[package]]
+name = "raphael-uds"
+version = "0.0.0"
+dependencies = [
+ "async-io",
+ "pretty_assertions",
+ "tempfile",
+ "tokio",
+ "tokio-util",
+ "uds_windows",
+]
+
+[[package]]
+name = "raphael-utils-absolute-path"
+version = "0.0.0"
+dependencies = [
+ "dirs",
+ "dunce",
+ "pretty_assertions",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "ts-rs",
+]
+
+[[package]]
+name = "raphael-utils-approval-presets"
+version = "0.0.0"
+dependencies = [
+ "raphael-protocol",
+]
+
+[[package]]
+name = "raphael-utils-cache"
+version = "0.0.0"
+dependencies = [
+ "lru 0.16.3",
+ "sha1 0.10.6",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-utils-cargo-bin"
+version = "0.0.0"
+dependencies = [
+ "assert_cmd",
+ "runfiles",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "raphael-utils-cli"
+version = "0.0.0"
+dependencies = [
+ "clap",
+ "pretty_assertions",
+ "raphael-protocol",
+ "raphael-shell-command",
+ "serde",
+ "toml 0.9.11+spec-1.1.0",
+]
+
+[[package]]
+name = "raphael-utils-elapsed"
+version = "0.0.0"
+
+[[package]]
+name = "raphael-utils-fuzzy-match"
+version = "0.0.0"
+
+[[package]]
+name = "raphael-utils-home-dir"
+version = "0.0.0"
+dependencies = [
+ "dirs",
+ "pretty_assertions",
+ "raphael-utils-absolute-path",
+ "tempfile",
+]
+
+[[package]]
+name = "raphael-utils-image"
+version = "0.0.0"
+dependencies = [
+ "base64 0.22.1",
+ "divan",
+ "image",
+ "mime_guess",
+ "raphael-utils-cache",
+ "thiserror 2.0.18",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-utils-json-to-toml"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "serde_json",
+ "toml 0.9.11+spec-1.1.0",
+]
+
+[[package]]
+name = "raphael-utils-oss"
+version = "0.0.0"
+dependencies = [
+ "raphael-core",
+ "raphael-lmstudio",
+ "raphael-model-provider-info",
+ "raphael-ollama",
+]
+
+[[package]]
+name = "raphael-utils-output-truncation"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-protocol",
+ "raphael-utils-string",
+]
+
+[[package]]
+name = "raphael-utils-path"
+version = "0.0.0"
+dependencies = [
+ "dunce",
+ "pretty_assertions",
+ "raphael-utils-absolute-path",
+ "tempfile",
+]
+
+[[package]]
+name = "raphael-utils-path-uri"
+version = "0.0.0"
+dependencies = [
+ "base64 0.22.1",
+ "pretty_assertions",
+ "raphael-utils-absolute-path",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.18",
+ "ts-rs",
+ "url",
+ "urlencoding",
+]
+
+[[package]]
+name = "raphael-utils-plugins"
+version = "0.0.0"
+dependencies = [
+ "raphael-exec-server",
+ "raphael-utils-absolute-path",
+ "raphael-utils-path-uri",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-utils-pty"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "filedescriptor",
+ "lazy_static",
+ "libc",
+ "log",
+ "portable-pty",
+ "pretty_assertions",
+ "shared_library",
+ "tokio",
+ "winapi",
+]
+
+[[package]]
+name = "raphael-utils-readiness"
+version = "0.0.0"
+dependencies = [
+ "assert_matches",
+ "thiserror 2.0.18",
+ "time",
+ "tokio",
+]
+
+[[package]]
+name = "raphael-utils-rustls-provider"
+version = "0.0.0"
+dependencies = [
+ "rustls",
+]
+
+[[package]]
+name = "raphael-utils-sandbox-summary"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "raphael-core",
+ "raphael-model-provider-info",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+]
+
+[[package]]
+name = "raphael-utils-sleep-inhibitor"
+version = "0.0.0"
+dependencies = [
+ "core-foundation 0.9.4",
+ "libc",
+ "tracing",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
+name = "raphael-utils-stream-parser"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+]
+
+[[package]]
+name = "raphael-utils-string"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "regex-lite",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "raphael-utils-template"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+]
+
+[[package]]
+name = "raphael-v8-poc"
+version = "0.0.0"
+dependencies = [
+ "pretty_assertions",
+ "v8",
+]
+
+[[package]]
+name = "raphael-web-search-extension"
+version = "0.0.0"
+dependencies = [
+ "http 1.4.0",
+ "pretty_assertions",
+ "raphael-api",
+ "raphael-core",
+ "raphael-extension-api",
+ "raphael-login",
+ "raphael-model-provider",
+ "raphael-model-provider-info",
+ "raphael-protocol",
+ "raphael-tools",
+ "schemars 0.8.22",
+ "serde_json",
+ "url",
+]
+
+[[package]]
+name = "raphael-windows-sandbox"
+version = "0.0.0"
+dependencies = [
+ "anyhow",
+ "base64 0.22.1",
+ "chrono",
+ "dirs-next",
+ "dunce",
+ "glob",
+ "pretty_assertions",
+ "rand 0.8.6",
+ "raphael-otel",
+ "raphael-protocol",
+ "raphael-utils-absolute-path",
+ "raphael-utils-pty",
+ "raphael-utils-string",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "tokio",
+ "tracing-appender",
+ "windows 0.58.0",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
