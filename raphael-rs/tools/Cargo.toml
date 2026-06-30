@@ -1,0 +1,38 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-tools"
+version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-code-mode = { workspace = true }
+raphael-connectors = { workspace = true }
+raphael-features = { workspace = true }
+raphael-file-system = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-output-truncation = { workspace = true }
+raphael-utils-pty = { workspace = true }
+raphael-utils-string = { workspace = true }
+jsonptr = { workspace = true }
+rmcp = { workspace = true, default-features = false, features = [
+    "base64",
+    "macros",
+    "schemars",
+    "server",
+] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+urlencoding = { workspace = true }
+
+[dev-dependencies]
+raphael-utils-cargo-bin = { workspace = true }
+pretty_assertions = { workspace = true }
+
+[lib]
+doctest = false

@@ -1,0 +1,14 @@
+# Core crate ownership.
+/raphael-rs/core/ @openai/raphael-core-agent-team
+/raphael-rs/exec-server-protocol/ @openai/raphael-core-agent-team
+/raphael-rs/ext/extension-api/ @openai/raphael-core-agent-team
+/raphael-rs/prompts/ @openai/raphael-core-agent-team
+/raphael-rs/utils/path-uri/ @openai/raphael-core-agent-team
+
+# Keep macOS AKV signing changes reviewed by Raphael maintainers.
+/.github/actions/setup-akv-pkcs11-codesigning/ @openai/raphael-core-agent-team
+/.github/scripts/macos-signing/ @openai/raphael-core-agent-team
+/.github/workflows/rust-release.yml @openai/raphael-core-agent-team
+
+# Keep ownership changes reviewed by the same team.
+/.github/CODEOWNERS @openai/raphael-core-agent-team

@@ -1,0 +1,6 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "arg0",
+    crate_name = "raphael_arg0",
+)

@@ -1,0 +1,33 @@
+[package]
+name = "raphael-arg0"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "raphael_arg0"
+path = "src/lib.rs"
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+raphael-apply-patch = { workspace = true }
+raphael-exec-server = { workspace = true }
+raphael-install-context = { workspace = true }
+raphael-linux-sandbox = { workspace = true }
+raphael-sandboxing = { workspace = true }
+raphael-shell-escalation = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-home-dir = { workspace = true }
+dotenvy = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread"] }
+
+[target.'cfg(windows)'.dependencies]
+raphael-windows-sandbox = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }

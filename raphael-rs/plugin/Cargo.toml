@@ -1,0 +1,24 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-plugin"
+version.workspace = true
+
+[lib]
+doctest = false
+name = "raphael_plugin"
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-config = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-path-uri = { workspace = true }
+raphael-utils-plugins = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }

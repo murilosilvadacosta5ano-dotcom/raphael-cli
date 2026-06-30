@@ -1,0 +1,40 @@
+[package]
+name = "raphael-app-server-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "raphael_app_server_client"
+path = "src/lib.rs"
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-app-server = { workspace = true }
+raphael-app-server-protocol = { workspace = true }
+raphael-arg0 = { workspace = true }
+raphael-config = { workspace = true }
+raphael-core = { workspace = true }
+raphael-exec-server = { workspace = true }
+raphael-feedback = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-uds = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-rustls-provider = { workspace = true }
+futures = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true, features = ["sync", "time", "rt"] }
+tokio-tungstenite = { workspace = true }
+toml = { workspace = true }
+tracing = { workspace = true }
+url = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }
+serde_json = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }

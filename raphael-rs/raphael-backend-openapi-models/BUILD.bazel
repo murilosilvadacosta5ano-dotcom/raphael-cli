@@ -1,0 +1,6 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "raphael-backend-openapi-models",
+    crate_name = "raphael_backend_openapi_models",
+)

@@ -1,0 +1,26 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-extension-api"
+version.workspace = true
+
+[lib]
+name = "raphael_extension_api"
+path = "src/lib.rs"
+test = false
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-config = { workspace = true }
+raphael-context-fragments = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-tools = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }
+tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }

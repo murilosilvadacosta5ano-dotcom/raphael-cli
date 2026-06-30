@@ -1,0 +1,6 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "exec-server-protocol",
+    crate_name = "raphael_exec_server_protocol",
+)

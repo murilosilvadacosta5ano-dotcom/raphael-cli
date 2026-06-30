@@ -1,0 +1,33 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-memories-extension"
+version.workspace = true
+
+[lib]
+name = "raphael_memories_extension"
+path = "src/lib.rs"
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-core = { workspace = true }
+raphael-extension-api = { workspace = true }
+raphael-features = { workspace = true }
+raphael-otel = { workspace = true }
+raphael-tools = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-output-truncation = { workspace = true }
+raphael-utils-template = { workspace = true }
+schemars = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true, features = ["fs"] }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = ["fs", "macros"] }

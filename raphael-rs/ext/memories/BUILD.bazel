@@ -1,0 +1,9 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "memories",
+    compile_data = glob([
+        "templates/**",
+    ]),
+    crate_name = "raphael_memories_extension",
+)

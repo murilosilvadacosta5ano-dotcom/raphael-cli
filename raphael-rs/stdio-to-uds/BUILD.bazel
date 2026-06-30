@@ -1,0 +1,6 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "stdio-to-uds",
+    crate_name = "raphael_stdio_to_uds",
+)

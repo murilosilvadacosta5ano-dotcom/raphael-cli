@@ -1,0 +1,124 @@
+{
+  "outputs": {
+    "raphael": {
+      "platforms": {
+        "macos-aarch64": {
+          "regex": "^raphael-package-aarch64-apple-darwin\\.tar\\.zst$",
+          "path": "bin/raphael"
+        },
+        "macos-x86_64": {
+          "regex": "^raphael-package-x86_64-apple-darwin\\.tar\\.zst$",
+          "path": "bin/raphael"
+        },
+        "linux-x86_64": {
+          "regex": "^raphael-package-x86_64-unknown-linux-musl\\.tar\\.zst$",
+          "path": "bin/raphael"
+        },
+        "linux-aarch64": {
+          "regex": "^raphael-package-aarch64-unknown-linux-musl\\.tar\\.zst$",
+          "path": "bin/raphael"
+        },
+        "windows-x86_64": {
+          "regex": "^raphael-package-x86_64-pc-windows-msvc\\.tar\\.zst$",
+          "path": "bin/raphael.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^raphael-package-aarch64-pc-windows-msvc\\.tar\\.zst$",
+          "path": "bin/raphael.exe"
+        }
+      }
+    },
+    "raphael-app-server": {
+      "platforms": {
+        "macos-aarch64": {
+          "regex": "^raphael-app-server-package-aarch64-apple-darwin\\.tar\\.zst$",
+          "path": "bin/raphael-app-server"
+        },
+        "macos-x86_64": {
+          "regex": "^raphael-app-server-package-x86_64-apple-darwin\\.tar\\.zst$",
+          "path": "bin/raphael-app-server"
+        },
+        "linux-x86_64": {
+          "regex": "^raphael-app-server-package-x86_64-unknown-linux-musl\\.tar\\.zst$",
+          "path": "bin/raphael-app-server"
+        },
+        "linux-aarch64": {
+          "regex": "^raphael-app-server-package-aarch64-unknown-linux-musl\\.tar\\.zst$",
+          "path": "bin/raphael-app-server"
+        },
+        "windows-x86_64": {
+          "regex": "^raphael-app-server-package-x86_64-pc-windows-msvc\\.tar\\.zst$",
+          "path": "bin/raphael-app-server.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^raphael-app-server-package-aarch64-pc-windows-msvc\\.tar\\.zst$",
+          "path": "bin/raphael-app-server.exe"
+        }
+      }
+    },
+    "raphael-responses-api-proxy": {
+      "platforms": {
+        "macos-aarch64": {
+          "regex": "^raphael-responses-api-proxy-aarch64-apple-darwin\\.zst$",
+          "path": "raphael-responses-api-proxy"
+        },
+        "macos-x86_64": {
+          "regex": "^raphael-responses-api-proxy-x86_64-apple-darwin\\.zst$",
+          "path": "raphael-responses-api-proxy"
+        },
+        "linux-x86_64": {
+          "regex": "^raphael-responses-api-proxy-x86_64-unknown-linux-musl\\.zst$",
+          "path": "raphael-responses-api-proxy"
+        },
+        "linux-aarch64": {
+          "regex": "^raphael-responses-api-proxy-aarch64-unknown-linux-musl\\.zst$",
+          "path": "raphael-responses-api-proxy"
+        },
+        "windows-x86_64": {
+          "regex": "^raphael-responses-api-proxy-x86_64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "raphael-responses-api-proxy.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^raphael-responses-api-proxy-aarch64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "raphael-responses-api-proxy.exe"
+        }
+      }
+    },
+    "bwrap": {
+      "platforms": {
+        "linux-x86_64": {
+          "regex": "^bwrap-x86_64-unknown-linux-musl\\.zst$",
+          "path": "bwrap"
+        },
+        "linux-aarch64": {
+          "regex": "^bwrap-aarch64-unknown-linux-musl\\.zst$",
+          "path": "bwrap"
+        }
+      }
+    },
+    "raphael-command-runner": {
+      "platforms": {
+        "windows-x86_64": {
+          "regex": "^raphael-command-runner-x86_64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "raphael-command-runner.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^raphael-command-runner-aarch64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "raphael-command-runner.exe"
+        }
+      }
+    },
+    "raphael-windows-sandbox-setup": {
+      "platforms": {
+        "windows-x86_64": {
+          "regex": "^raphael-windows-sandbox-setup-x86_64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "raphael-windows-sandbox-setup.exe"
+        },
+        "windows-aarch64": {
+          "regex": "^raphael-windows-sandbox-setup-aarch64-pc-windows-msvc\\.exe\\.zst$",
+          "path": "raphael-windows-sandbox-setup.exe"
+        }
+      }
+    }
+  }
+}

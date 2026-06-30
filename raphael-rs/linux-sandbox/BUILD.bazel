@@ -1,0 +1,9 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "linux-sandbox",
+    crate_name = "raphael_linux_sandbox",
+    extra_binaries = [
+        "//raphael-rs/bwrap:bwrap",
+    ],
+)

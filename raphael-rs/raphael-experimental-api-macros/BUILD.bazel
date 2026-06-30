@@ -1,0 +1,7 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "raphael-experimental-api-macros",
+    crate_name = "raphael_experimental_api_macros",
+    proc_macro = True,
+)

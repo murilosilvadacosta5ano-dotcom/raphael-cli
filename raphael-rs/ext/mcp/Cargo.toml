@@ -1,0 +1,37 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-mcp-extension"
+version.workspace = true
+
+[lib]
+name = "raphael_mcp_extension"
+path = "src/lib.rs"
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-core = { workspace = true }
+raphael-core-plugins = { workspace = true }
+raphael-config = { workspace = true }
+raphael-connectors-extension = { workspace = true }
+raphael-exec-server = { workspace = true }
+raphael-extension-api = { workspace = true }
+raphael-features = { workspace = true }
+raphael-mcp = { workspace = true }
+raphael-plugin = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-path-uri = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true, features = ["sync"] }
+
+[dev-dependencies]
+raphael-login = { workspace = true }
+pretty_assertions = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }

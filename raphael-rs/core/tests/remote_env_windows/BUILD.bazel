@@ -1,0 +1,30 @@
+load("//bazel/rules/testing/wine:wine.bzl", "wine_rust_test")
+
+wine_rust_test(
+    name = "smoke-test",
+    timeout = "short",
+    srcs = ["remote_env_windows_test.rs"],
+    crate_name = "remote_env_windows_test",
+    crate_root = "remote_env_windows_test.rs",
+    host_binaries = {
+        "raphael-app-server": "//raphael-rs/app-server:raphael-app-server",
+    },
+    windows_binaries = {
+        "wine-windows-exec-server": "//raphael-rs/exec-server/testing:windows-exec-server",
+    },
+    deps = [
+        "//raphael-rs/app-server-protocol",
+        "//raphael-rs/app-server/tests/common",
+        "//raphael-rs/core/tests/common",
+        "//raphael-rs/exec-server",
+        "//raphael-rs/exec-server/testing:wine-exec-server-test-support",
+        "//raphael-rs/features",
+        "//raphael-rs/protocol",
+        "//raphael-rs/utils/path-uri",
+        "@crates//:anyhow",
+        "@crates//:pretty_assertions",
+        "@crates//:serde_json",
+        "@crates//:tempfile",
+        "@crates//:tokio",
+    ],
+)

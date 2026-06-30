@@ -1,0 +1,7 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "execpolicy-legacy",
+    compile_data = ["src/default.policy"],
+    crate_name = "raphael_execpolicy_legacy",
+)

@@ -1,0 +1,25 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-prompts"
+version.workspace = true
+
+[lib]
+doctest = false
+name = "raphael_prompts"
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+raphael-context-fragments = { workspace = true }
+raphael-git-utils = { workspace = true }
+raphael-execpolicy = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-template = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }

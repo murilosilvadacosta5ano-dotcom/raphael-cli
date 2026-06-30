@@ -1,0 +1,9 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "rmcp-client",
+    crate_name = "raphael_rmcp_client",
+    extra_binaries = [
+        "//raphael-rs/cli:raphael",
+    ],
+)

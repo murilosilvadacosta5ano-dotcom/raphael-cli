@@ -1,0 +1,9 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "windows-sandbox-rs",
+    build_script_data = [
+        "raphael-windows-sandbox-setup.manifest",
+    ],
+    crate_name = "raphael_windows_sandbox",
+)

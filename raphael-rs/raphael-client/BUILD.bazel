@@ -1,0 +1,7 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "raphael-client",
+    compile_data = glob(["tests/fixtures/**"]),
+    crate_name = "raphael_client",
+)

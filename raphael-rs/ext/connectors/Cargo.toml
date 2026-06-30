@@ -1,0 +1,22 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-connectors-extension"
+version.workspace = true
+
+[lib]
+name = "raphael_connectors_extension"
+path = "src/lib.rs"
+doctest = false
+test = false
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-connectors = { workspace = true }
+raphael-core-plugins = { workspace = true }
+raphael-plugin = { workspace = true }
+raphael-utils-path-uri = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

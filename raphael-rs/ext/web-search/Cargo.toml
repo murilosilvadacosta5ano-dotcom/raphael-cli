@@ -1,0 +1,30 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-web-search-extension"
+version.workspace = true
+
+[lib]
+name = "raphael_web_search_extension"
+path = "src/lib.rs"
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-api = { workspace = true }
+raphael-core = { workspace = true }
+raphael-extension-api = { workspace = true }
+raphael-login = { workspace = true }
+raphael-model-provider = { workspace = true }
+raphael-model-provider-info = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-tools = { workspace = true }
+http = { workspace = true }
+schemars = { workspace = true }
+serde_json = { workspace = true }
+url = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }

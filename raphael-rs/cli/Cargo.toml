@@ -1,0 +1,106 @@
+[package]
+name = "raphael-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "build.rs"
+
+[[bin]]
+name = "raphael"
+path = "src/main.rs"
+
+[lib]
+name = "raphael_cli"
+path = "src/lib.rs"
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true, features = ["derive", "env"] }
+clap_complete = { workspace = true }
+raphael-app-server = { workspace = true }
+raphael-app-server-daemon = { workspace = true }
+raphael-app-server-protocol = { workspace = true }
+raphael-app-server-test-client = { workspace = true }
+raphael-arg0 = { workspace = true }
+raphael-api = { workspace = true }
+raphael-chatgpt = { workspace = true }
+raphael-cloud-tasks = { path = "../cloud-tasks" }
+raphael-utils-cli = { workspace = true }
+raphael-config = { workspace = true }
+raphael-core = { workspace = true }
+raphael-core-plugins = { workspace = true }
+raphael-home = { workspace = true }
+raphael-exec = { workspace = true }
+raphael-exec-server = { workspace = true }
+raphael-execpolicy = { workspace = true }
+raphael-features = { workspace = true }
+raphael-git-utils = { workspace = true }
+raphael-install-context = { workspace = true }
+raphael-login = { workspace = true }
+raphael-memories-write = { workspace = true }
+raphael-mcp = { workspace = true }
+raphael-mcp-server = { workspace = true }
+raphael-model-provider = { workspace = true }
+raphael-models-manager = { workspace = true }
+raphael-plugin = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-responses-api-proxy = { workspace = true }
+raphael-rmcp-client = { workspace = true }
+raphael-rollout = { workspace = true }
+raphael-rollout-trace = { workspace = true }
+raphael-sandboxing = { workspace = true }
+raphael-state = { workspace = true }
+raphael-stdio-to-uds = { workspace = true }
+raphael-terminal-detection = { workspace = true }
+raphael-tui = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-path = { workspace = true }
+crossterm = { workspace = true }
+http = { workspace = true }
+libc = { workspace = true }
+os_info = { workspace = true }
+owo-colors = { workspace = true }
+regex-lite = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+supports-color = { workspace = true }
+sys-locale = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = [
+    "io-std",
+    "macros",
+    "net",
+    "process",
+    "rt-multi-thread",
+    "signal",
+    "time",
+] }
+toml = { workspace = true }
+tracing = { workspace = true }
+tracing-appender = { workspace = true }
+tracing-subscriber = { workspace = true }
+unicode-segmentation = { workspace = true }
+url = { workspace = true }
+which = { workspace = true }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+raphael_windows_sandbox = { package = "raphael-windows-sandbox", path = "../windows-sandbox-rs" }
+windows-sys = { version = "0.52", features = [
+    "Win32_Foundation",
+    "Win32_System_Console",
+] }
+
+[dev-dependencies]
+app_test_support = { workspace = true }
+assert_cmd = { workspace = true }
+assert_matches = { workspace = true }
+raphael-utils-cargo-bin = { workspace = true }
+insta = { workspace = true }
+predicates = { workspace = true }
+pretty_assertions = { workspace = true }
+sqlx = { workspace = true }
+wiremock = { workspace = true }

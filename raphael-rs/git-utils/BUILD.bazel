@@ -1,0 +1,6 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "git-utils",
+    crate_name = "raphael_git_utils",
+)

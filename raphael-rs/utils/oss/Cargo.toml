@@ -1,0 +1,17 @@
+[package]
+name = "raphael-utils-oss"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+raphael-core = { workspace = true }
+raphael-lmstudio = { workspace = true }
+raphael-model-provider-info = { workspace = true }
+raphael-ollama = { workspace = true }
+
+[lib]
+doctest = false

@@ -1,0 +1,6 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "context-fragments",
+    crate_name = "raphael_context_fragments",
+)

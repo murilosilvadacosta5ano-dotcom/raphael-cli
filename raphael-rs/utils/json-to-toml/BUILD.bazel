@@ -1,0 +1,6 @@
+load("//:defs.bzl", "raphael_rust_crate")
+
+raphael_rust_crate(
+    name = "json-to-toml",
+    crate_name = "raphael_utils_json_to_toml",
+)

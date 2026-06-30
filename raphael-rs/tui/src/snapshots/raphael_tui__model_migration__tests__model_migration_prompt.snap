@@ -1,0 +1,18 @@
+---
+source: tui/src/model_migration.rs
+expression: terminal.backend()
+---
+
+> Raphael just got an upgrade. Introducing gpt-5.1-raphael-max.
+
+  Upgrade to gpt-5.2-raphael for the latest and greatest
+  agentic coding model.
+
+  You can continue using gpt-5.1-raphael-mini if you prefer.
+
+  Choose how you'd like Raphael to proceed.
+
+› 1. Try new model
+  2. Use existing model
+
+  Use ↑/↓ to move, press enter to confirm

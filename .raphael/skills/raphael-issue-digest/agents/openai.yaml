@@ -1,0 +1,4 @@
+interface:
+  display_name: "Raphael Issue Digest"
+  short_description: "Summarize Raphael issues by labels or all areas"
+  default_prompt: "Use $raphael-issue-digest to run the Raphael issue digest for labels tui and exec over the previous 24 hours."

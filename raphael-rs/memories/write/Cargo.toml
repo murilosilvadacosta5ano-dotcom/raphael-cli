@@ -1,0 +1,49 @@
+[package]
+edition.workspace = true
+license.workspace = true
+name = "raphael-memories-write"
+version.workspace = true
+
+[lib]
+name = "raphael_memories_write"
+path = "src/lib.rs"
+doctest = false
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+chrono = { workspace = true }
+raphael-backend-client = { workspace = true }
+raphael-core = { workspace = true }
+raphael-config = { workspace = true }
+raphael-features = { workspace = true }
+raphael-git-utils = { workspace = true }
+raphael-login = { workspace = true }
+raphael-model-provider = { workspace = true }
+raphael-otel = { workspace = true }
+raphael-protocol = { workspace = true }
+raphael-rollout = { workspace = true }
+raphael-rollout-trace = { workspace = true }
+raphael-secrets = { workspace = true }
+raphael-state = { workspace = true }
+raphael-terminal-detection = { workspace = true }
+raphael-utils-absolute-path = { workspace = true }
+raphael-utils-output-truncation = { workspace = true }
+raphael-utils-template = { workspace = true }
+futures = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+tokio = { workspace = true, features = ["fs", "rt", "sync", "time"] }
+tracing = { workspace = true, features = ["log"] }
+uuid = { workspace = true, features = ["v4", "v5"] }
+
+[dev-dependencies]
+raphael-model-provider-info = { workspace = true }
+raphael-models-manager = { workspace = true }
+core_test_support = { workspace = true }
+pretty_assertions = { workspace = true }
+tempfile = { workspace = true }
+tokio = { workspace = true, features = ["fs", "macros"] }
+wiremock = { workspace = true }
